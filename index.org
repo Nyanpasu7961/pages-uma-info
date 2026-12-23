@@ -1,5 +1,13 @@
 #+TITLE: ULC Track Primer
 #+SETUPFILE: https://fniessen.github.io/org-html-themes/org/setup/html-theme-readtheorg.setup
+#+HTML_HEAD: <style>
+#+HTML_HEAD: body, #content, #postamble { background:#1e1e1e !important; color:#ddd !important; }
+#+HTML_HEAD: h1, h2, h3, h4, h5, h6 { color:#eee !important; }
+#+HTML_HEAD: a { color:#6cb6ff !important; }
+#+HTML_HEAD: table, th, td { background:#252526 !important; color:#ddd !important; border-color:#444 !important; }
+#+HTML_HEAD: pre, pre.src, pre.example, code { background:#111 !important; color:#ddd !important; border-color:#444 !important; }
+#+HTML_HEAD: #table-of-contents { background:#181818 !important; }
+#+HTML_HEAD: </style>
 
 * Top-Level Heading
 ** About Me
