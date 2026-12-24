@@ -9,6 +9,24 @@
 #+HTML_HEAD: #table-of-contents { background:#181818 !important; }
 #+HTML_HEAD: </style>
 
+:FUNCTIONS:
+#+NAME: setup
+#+begin_src emacs-lisp :results silent :exports none
+(defun gen-image (file)
+  (concat "@@html:<img src=\"" file
+          "\" width=\"50\" alt=\"\">@@"))
+#+end_src
+:END:
+
+#+MACRO: front-icon (eval (gen-image "./res/style_front.svg"))
+#+MACRO: pace-icon (eval (gen-image "./res/style_pace.svg"))
+#+MACRO: late-icon (eval (gen-image "./res/style_late.svg"))
+#+MACRO: end-icon (eval (gen-image "./res/style_end.svg"))
+
+
+
+
+
 * Top-Level Heading
 ** About Me
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
@@ -38,3 +56,12 @@ int main() {
 
 
 
+** Hai, Neko desu.
+
+Here is a Pace Chaser style. As seen in {{{front-icon}}}
+
+
+
+# Local Variables:
+# eval: (save-excursion (org-babel-goto-named-src-block "setup") (org-babel-execute-src-block))
+# End:
