@@ -229,7 +229,7 @@ For further investigation into the tracks\, please go to https://uma.moe/tools/s
 
 * Sprint Racecourses
 ** Build Recommendations
-** Track 1: Sapporo 1200m {{{fall-icon}}} {{{cloudy-icon}}} Firm Right
+** Track 1: Sapporo 1200m | {{{fall-icon}}} {{{cloudy-icon}}} Firm Right
 call_ulc(n=1,dist=1200)
 
 {{{sapporo1200-map}}}
@@ -240,88 +240,88 @@ large enough an advantage. Thus, it is critical to have a surplus of acceleratio
 leading into the Late Race (call_ts(dist=1200, n=2)) as all the advantage gain is concentrated in this one area.
 Effective inherited acceleration skills are {{{cs(Angling and Scheming)}}} {{{s-front-icon}}},
 {{{cs(Shooting for Victory!)}}} {{{s-pace-icon}}} and {{{cs(Budding Blossom)}}}
-{{{s-pace-icon}}} {{{s-late-icon}}}.
+{{{s-pace-icon}}}.
 
 {{{cs(lead the charge!)}}}
 
 A table of high-effect inheritances and gold (and thus corresponding white) skills are give here:
 
 
-** Track 2: Chukyo 1200m {{{summer-icon}}} {{{sunny-icon}}} Firm Left
+** Track 2: Chukyo 1200m | {{{summer-icon}}} {{{sunny-icon}}} Firm Left
 call_ulc(n=2,dist=1200)
 
 {{{chukyo1200-map}}}
 
-** Track 3: Nakayama 1200m Outer {{{fall-icon}}} {{{sunny-icon}}} Good Right
+** Track 3: Nakayama 1200m Outer | {{{fall-icon}}} {{{sunny-icon}}} Good Right
 call_ulc(n=3,dist=1200)
 
 {{{nakayama1200o-map}}}
 
 * Mile Racecourses
 ** Build Recommendations
-** Track 1: Fukushima 1800m {{{winter-icon}}} {{{cloudy-icon}}} Firm Right
+** Track 1: Fukushima 1800m | {{{winter-icon}}} {{{cloudy-icon}}} Firm Right
 
 call_ulc(n=1,dist=1800,threshold="stam")
 
 {{{fukushima1800-map}}}
 
-** Track 2: Tokyo 1800m {{{spring-icon}}} {{{sunny-icon}}} Firm Left
+** Track 2: Tokyo 1800m | {{{spring-icon}}} {{{sunny-icon}}} Firm Left
 call_ulc(n=2,dist=1800,threshold="speed")
 
 {{{tokyo1800-map}}}
 
-** Track 3: Kyoto 1600m Outer {{{fall-icon}}} {{{sunny-icon}}} Firm Right
+** Track 3: Kyoto 1600m Outer | {{{fall-icon}}} {{{sunny-icon}}} Firm Right
 call_ulc(n=3,dist=1600,threshold="speed")
 
 {{{kyoto1600o-map}}}
 
 * Medium Racecourses
 ** Build Recommendations
-** Track 1: Kyoto 2200m Outer {{{summer-icon}}} {{{sunny-icon}}} Firm Right
+** Track 1: Kyoto 2200m Outer | {{{summer-icon}}} {{{sunny-icon}}} Firm Right
 call_ulc(n=1,dist=2200,threshold="speed")
 
 {{{kyoto2200o-map}}}
 
-** Track 2: Sapporo 2000m {{{winter-icon}}} {{{cloudy-icon}}} Good Right
+** Track 2: Sapporo 2000m | {{{winter-icon}}} {{{cloudy-icon}}} Good Right
 call_ulc(n=2,dist=2000,threshold="power")
 
 {{{sapporo2000-map}}}
 
-** Track 3: Tokyo 2400m {{{fall-icon}}} {{{sunny-icon}}} Firm Left
+** Track 3: Tokyo 2400m | {{{fall-icon}}} {{{sunny-icon}}} Firm Left
 call_ulc(n=3,dist=2400)
 
 {{{tokyo2400-map}}}
 
 * Long Racecourses
 ** Build Recommendations
-** Track 1: Hanshin 3000m {{{fall-icon}}} {{{rainy-icon}}} Soft Right
+** Track 1: Hanshin 3000m | {{{fall-icon}}} {{{rainy-icon}}} Soft Right
 call_ulc(n=1,dist=3000,threshold="power")
 
 {{{hanshin3000-map}}}
 
-** Track 2: Hakodate 2600m {{{spring-icon}}} {{{sunny-icon}}} Firm Right
+** Track 2: Hakodate 2600m | {{{spring-icon}}} {{{sunny-icon}}} Firm Right
 call_ulc(n=2,dist=2600,threshold="stam")
 
 {{{hakodate2600-map}}}
 
-** Track 3: Nakayama 2500m Inner {{{winter-icon}}} {{{cloudy-icon}}} Firm Right
+** Track 3: Nakayama 2500m Inner | {{{winter-icon}}} {{{cloudy-icon}}} Firm Right
 call_ulc(n=3,dist=2500,threshold="stam/guts")
 
 {{{nakayama2500i-map}}}
 
 * Dirt Racecourses
 ** Build Recommendations
-** Track 1: Morioka 2000m {{{fall-icon}}} {{{sunny-icon}}} Firm Left
+** Track 1: Morioka 2000m | {{{fall-icon}}} {{{sunny-icon}}} Firm Left
 call_ulc(n=1,dist=2000,threshold="stam")
 
 {{{morioka2000-map}}}
 
-** Track 2: Kawasaki 1600m {{{summer-icon}}} {{{cloudy-icon}}} Firm Left
+** Track 2: Kawasaki 1600m | {{{summer-icon}}} {{{cloudy-icon}}} Firm Left
 call_ulc(n=2,dist=1600,threshold="wit")
 
 {{{kawasaki1600-map}}}
 
-** Track 3: Chukyo 1800m {{{winter-icon}}} {{{sunny-icon}}} Firm Left
+** Track 3: Chukyo 1800m | {{{winter-icon}}} {{{sunny-icon}}} Firm Left
 call_ulc(n=3,dist=1800,threshold="stam")
 
 {{{chukyo1800-map}}}
