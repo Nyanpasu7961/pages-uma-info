@@ -20,7 +20,7 @@
 
 #+HTML_HEAD: <style>
 #+HTML_HEAD: .box { border:1px solid #555; background:#252526; padding:1em; margin:1em 0; }
-#+HTML_HEAD: .icon {max-width: 100%; height: 24px; display: block;}
+#+HTML_HEAD: .icon {max-width: 100%; width:20px; height: 20px; flex: 0 0 auto;}
 #+HTML_HEAD: </style>
 
 #+HTML_HEAD: <script>
@@ -137,7 +137,7 @@
                 (concat "<br><br>Threshold: "
                         (mapconcat
                          (lambda (s)
-                           (format "<img src=\"./res/%s.svg\" width=\"20\" alt=\"\"> %s"
+                           (format "<img src=\"./res/%s.svg\" alt=\"\" class=\"icon\"> %s"
                                    (car s) (cdr s)))
                          stats
                          " / "))
