@@ -12,8 +12,8 @@
 #+HTML_HEAD: pre, pre.src, pre.example, code { background:#111 !important; color:#ddd !important; border-color:#444 !important; overflow-x:auto; }
 #+HTML_HEAD: #table-of-contents { background:#181818 !important; }
 #+HTML_HEAD: @media screen and (min-width: 768px) {
-#+HTML_HEAD:   body { padding-left:430px !important; }
-#+HTML_HEAD:   #table-of-contents { width:420px !important; }
+#+HTML_HEAD:   body { padding-left:415px !important; }
+#+HTML_HEAD:   #table-of-contents { width:405px !important; }
 #+HTML_HEAD:   #table-of-contents h2, #text-table-of-contents { width:auto !important; }
 #+HTML_HEAD: }
 #+HTML_HEAD: </style>
@@ -30,19 +30,30 @@
 #+HTML_HEAD: </script>
 :END:
 
-#+OPTIONS: num:nil
+#+MACRO: br @@html:<br>@@
+
+
+#+OPTIONS: num:nil html-postamble:nil
 #+NAME: setup
 #+begin_src emacs-lisp :results silent :exports none
   (defun gen-icon-style (file &optional size)
     (format "@@html:<img src=\"%s\" width=\"%s\" alt=\"\">@@"
   	  file (or size 50)))
+  (defun gen-map (file &optional size)
+    (format "@@html:<img src=\"%s\" width=\"%s\" alt=\"\" style=\"display:block; margin:0 auto;\">@@"
+  	  file (or size 800)))
 #+end_src
 :STYLE_ICON:
 #+MACRO: front-icon (eval (gen-icon-style "./res/style_front.svg"))
+#+MACRO: s-front-icon (eval (gen-icon-style "./res/style_front.svg" 20))
 #+MACRO: pace-icon (eval (gen-icon-style "./res/style_pace.svg"))
+#+MACRO: s-pace-icon (eval (gen-icon-style "./res/style_pace.svg" 20))
 #+MACRO: late-icon (eval (gen-icon-style "./res/style_late.svg"))
+#+MACRO: s-late-icon (eval (gen-icon-style "./res/style_late.svg" 20))
 #+MACRO: end-icon (eval (gen-icon-style "./res/style_end.svg"))
+#+MACRO: s-end-icon (eval (gen-icon-style "./res/style_end.svg" 20))
 :END:
+
 :MAP_CONDITIONS:
 #+MACRO: spring-icon (eval (gen-icon-style "./res/spring.png" 20))
 #+MACRO: summer-icon (eval (gen-icon-style "./res/summer.png" 20))
@@ -55,36 +66,70 @@
 #+MACRO: snowy-icon (eval (gen-icon-style "./res/snowy.png" 20))
 :END:
 :MAP_DATA:
-#+MACRO: sapporo1200-map (eval (gen-icon-style "./res/course_data/10101.png" 600))
-#+MACRO: chukyo1200-map (eval (gen-icon-style "./res/course_data/10701.png" 600))
-#+MACRO: nakayama1200o-map (eval (gen-icon-style "./res/course_data/10501.png" 600))
-#+MACRO: fukushima1800-map (eval (gen-icon-style "./res/course_data/10402.png" 600))
-#+MACRO: tokyo1800-map (eval (gen-icon-style "./res/course_data/10603.png" 600))
-#+MACRO: kyoto1600o-map (eval (gen-icon-style "./res/course_data/10805.png" 600))
-#+MACRO: kyoto2200o-map (eval (gen-icon-style "./res/course_data/10909.png" 600))
-#+MACRO: sapporo2000-map (eval (gen-icon-style "./res/course_data/10104.png" 600))
-#+MACRO: tokyo2400-map (eval (gen-icon-style "./res/course_data/10606.png" 600))
-#+MACRO: hanshin3000-map (eval (gen-icon-style "./res/course_data/10909.png" 600))
-#+MACRO: hakodate2600-map (eval (gen-icon-style "./res/course_data/10205.png" 600))
-#+MACRO: nakayama2500i-map (eval (gen-icon-style "./res/course_data/10506.png" 600))
-#+MACRO: morioka2000-map (eval (gen-icon-style "./res/course_data/11302.png" 600))
-#+MACRO: kawasaki1600-map (eval (gen-icon-style "./res/course_data/11504.png" 600))
-#+MACRO: chukyo1800-map (eval (gen-icon-style "./res/course_data/10708.png" 600))
+#+MACRO: sapporo1200-map (eval (gen-map "./res/course_data/10101.png"))
+#+MACRO: chukyo1200-map (eval (gen-map "./res/course_data/10701.png"))
+#+MACRO: nakayama1200o-map (eval (gen-map "./res/course_data/10501.png"))
+#+MACRO: fukushima1800-map (eval (gen-map "./res/course_data/10402.png"))
+#+MACRO: tokyo1800-map (eval (gen-map "./res/course_data/10603.png"))
+#+MACRO: kyoto1600o-map (eval (gen-map "./res/course_data/10805.png"))
+#+MACRO: kyoto2200o-map (eval (gen-map "./res/course_data/10909.png"))
+#+MACRO: sapporo2000-map (eval (gen-map "./res/course_data/10104.png"))
+#+MACRO: tokyo2400-map (eval (gen-map "./res/course_data/10606.png"))
+#+MACRO: hanshin3000-map (eval (gen-map "./res/course_data/10909.png"))
+#+MACRO: hakodate2600-map (eval (gen-map "./res/course_data/10205.png"))
+#+MACRO: nakayama2500i-map (eval (gen-map "./res/course_data/10506.png"))
+#+MACRO: morioka2000-map (eval (gen-map "./res/course_data/11302.png"))
+#+MACRO: kawasaki1600-map (eval (gen-map "./res/course_data/11504.png"))
+#+MACRO: chukyo1800-map (eval (gen-map "./res/course_data/10708.png"))
 :END:
 
 #+NAME: skills
 #+BEGIN_SRC sqlite :db "./res/skill_desc.db" :colnames no :var name="" :list :results html :exports none
   SELECT '<button class="more" data-for="s' || rowid || '">$name</button>'
-  || '<span class="details" id="s' || rowid || '">' || description || '</span>'
-  FROM skills WHERE skill_name = '$name' LIMIT 1;
+  || '<span class="details" id="s' || rowid || '">'
+  || replace(description, '@', '<br>' || '@' || '<br>')
+  || '</span>'
+  FROM skills WHERE LOWER(skill_name) = LOWER('$name') LIMIT 1;
 #+END_SRC
 
 #+MACRO: cs call_skills(name="$1")
 
+
 #+MACRO: box @@html:<span class="box" style="display:block"><b>Featured in rounds: @@$1@@html:</b></span>@@
-#+MACRO: ulc1 {{{box(Upper Bracket 1\, Lower Bracket 1-3)}}}
-#+MACRO: ulc2 {{{box(Upper Bracket 2\, Lower Bracket 4-5\, Lower Bracket Finals)}}}
-#+MACRO: ulc3 {{{box(Grand Final)}}}
+#+NAME: ulc
+#+BEGIN_SRC emacs-lisp :var dist=1200 n=1 :results html :exports none
+(let ((pos (lambda (x) (round (* dist x)))))
+  (format "<div class=\"box\"><b>Featured in rounds: %s</b><br><br>%s</div>"
+          (pcase n
+            (1 "Upper Bracket 1, Lower Bracket 1-3")
+            (2 "Upper Bracket 2, Lower Bracket 4, 5, Finals")
+            (3 "Grand Final")
+            (_ "Unknown bracket"))
+          (mapconcat
+           (lambda (p)
+             (format "%s: %d-%dm"
+                     (nth 0 p)
+                     (funcall pos (nth 1 p))
+                     (funcall pos (nth 2 p))))
+           `(("Early Race" 0 ,(/ 1.0 6))
+             ("Mid Race" ,(/ 1.0 6) ,(/ 2.0 3))
+             ("Late Race" ,(/ 2.0 3) ,(/ 5.0 6))
+             ("Last Spurt" ,(/ 5.0 6) 1))
+           "<br>")))
+#+END_SRC
+
+#+NAME: ts
+#+BEGIN_SRC emacs-lisp :var dist=1200 n=1 :results raw :exports none
+(let ((pos (lambda (k)
+             (round (* dist
+                       (pcase k
+                         (0 0)
+                         (1 (/ 1.0 6))
+                         (2 (/ 2.0 3))
+                         (3 (/ 5.0 6))
+                         (_ 1)))))))
+  (format "%d-%dm" (funcall pos n) (funcall pos (1+ n))))
+#+END_SRC
 
 #+begin_export html
 <style>
@@ -93,15 +138,20 @@
   .details {
     position: absolute; top: 0; left: 0; z-index: 2147483647;
     display: block; box-sizing: border-box;
-    width: max-content; max-width: min(320px, 90vw);
+    width: max-content; max-width: min(390px, 90vw); max-height: min(400px, 90vh);
     padding: .75rem 1rem; border-radius: 6px;
     background: #222; color: #eee;
     box-shadow: 0 4px 16px rgba(0,0,0,.4);
+    white-space: normal; overflow-wrap: anywhere; text-align: left;
 
     opacity: 0; visibility: hidden; transform: translateY(6px);
     transition: opacity .2s, transform .2s, visibility .2s;
   }
   .details.open { opacity: 1; visibility: visible; transform: none; }
+
+  .details * { box-sizing: border-box; max-width: 100%; }
+  .details pre, .details code { white-space: pre-wrap; }
+  .details img { height: auto; }
 
   .details::after {   /* arrow */
     content: ""; position: absolute; left: var(--arrow);
@@ -146,23 +196,35 @@ document.addEventListener("click", (e) => {
 #+end_export
 
 
+
+
 This is a reference document for course data on the Uma Legends Cup Jan 2027 used for sketching out uma builds
 and writing further specific notes about the track. Note that all red skills are banned.
 
 * Sprint Racecourses
 ** Build Recommendations
 ** Track 1: Sapporo 1200m {{{fall-icon}}} {{{cloudy-icon}}} Firm Right
-{{{ulc1}}}
+call_ulc(n=1,dist=1200)
 
 {{{sapporo1200-map}}}
 
+This track's acceleration starts at 800m, which is right before the later half (804.5m) of the final corner.  
+Given the short length of the mid-race (as we'll see in the other Sprint tracks), there isn't space to gain
+large enough an advantage. Thus, it is critical to have a surplus of acceleration skills and speed carry-over
+leading into the Late Race (call_ts(dist=1200, n=2)). Effective inherited acceleration skills are
+{{{cs(Angling and Scheming)}}} {{{s-front-icon}}}, {{{cs(Shooting for Victory!)}}} {{{s-pace-icon}}} and {{{cs(Budding Blossom)}}}
+{{{s-pace-icon}}}{{{s-late-icon}}}.
+
+A table of high-effect inheritances and gold (and thus corresponding white) skills are give here:
+
+
 ** Track 2: Chukyo 1200m {{{summer-icon}}} {{{sunny-icon}}} Firm Left
-{{{ulc2}}}
+call_ulc(n=2,dist=1200)
 
 {{{chukyo1200-map}}}
 
 ** Track 3: Nakayama 1200m Outer {{{fall-icon}}} {{{sunny-icon}}} Good Right
-{{{ulc3}}}
+call_ulc(n=3,dist=1200)
 
 {{{nakayama1200o-map}}}
 
@@ -170,68 +232,68 @@ and writing further specific notes about the track. Note that all red skills are
 ** Build Recommendations
 ** Track 1: Fukushima 1800m {{{winter-icon}}} {{{cloudy-icon}}} Firm Right
 
-{{{ulc1}}}
+call_ulc(n=1,dist=1800)
 
 {{{fukushima1800-map}}}
 
 ** Track 2: Tokyo 1800m {{{spring-icon}}} {{{sunny-icon}}} Firm Left
-{{{ulc2}}}
+call_ulc(n=2,dist=1800)
 
 {{{tokyo1800-map}}}
 
 ** Track 3: Kyoto 1600m Outer {{{fall-icon}}} {{{sunny-icon}}} Firm Right
-{{{ulc3}}}
+call_ulc(n=3,dist=1600)
 
 {{{kyoto1600o-map}}}
 
 * Medium Racecourses
 ** Build Recommendations
 ** Track 1: Kyoto 2200m Outer {{{summer-icon}}} {{{sunny-icon}}} Firm Right
-{{{ulc1}}}
+call_ulc(n=1,dist=2200)
 
 {{{kyoto2200o-map}}}
 
 ** Track 2: Sapporo 2000m {{{winter-icon}}} {{{cloudy-icon}}} Good Right
-{{{ulc2}}}
+call_ulc(n=2,dist=2000)
 
 {{{sapporo2000-map}}}
 
 ** Track 3: Tokyo 2400m {{{fall-icon}}} {{{sunny-icon}}} Firm Left
-{{{ulc3}}}
+call_ulc(n=3,dist=2400)
 
 {{{tokyo2400-map}}}
 
 * Long Racecourses
 ** Build Recommendations
 ** Track 1: Hanshin 3000m {{{fall-icon}}} {{{rainy-icon}}} Soft Right
-{{{ulc1}}}
+call_ulc(n=1,dist=3000)
 
 {{{hanshin3000-map}}}
 
 ** Track 2: Hakodate 2600m {{{spring-icon}}} {{{sunny-icon}}} Firm Right
-{{{ulc2}}}
+call_ulc(n=2,dist=2600)
 
 {{{hakodate2600-map}}}
 
 ** Track 3: Nakayama 2500m Inner {{{winter-icon}}} {{{cloudy-icon}}} Firm Right
-{{{ulc3}}}
+call_ulc(n=3,dist=2500)
 
 {{{nakayama2500i-map}}}
 
 * Dirt Racecourses
 ** Build Recommendations
 ** Track 1: Morioka 2000m {{{fall-icon}}} {{{sunny-icon}}} Firm Left
-{{{ulc1}}}
+call_ulc(n=1,dist=2000)
 
 {{{morioka2000-map}}}
 
 ** Track 2: Kawasaki 1600m {{{summer-icon}}} {{{cloudy-icon}}} Firm Left
-{{{ulc2}}}
+call_ulc(n=2,dist=1600)
 
 {{{kawasaki1600-map}}}
 
 ** Track 3: Chukyo 1800m {{{winter-icon}}} {{{sunny-icon}}} Firm Left
-{{{ulc3}}}
+call_ulc(n=3,dist=1800)
 
 {{{chukyo1800-map}}}
 
