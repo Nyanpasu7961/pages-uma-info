@@ -20,6 +20,7 @@
 
 #+HTML_HEAD: <style>
 #+HTML_HEAD: .box { border:1px solid #555; background:#252526; padding:1em; margin:1em 0; }
+#+HTML_HEAD: .icon {max-width: 100%; width: 24px; height: auto; display: block;}
 #+HTML_HEAD: </style>
 
 #+HTML_HEAD: <script>
@@ -37,7 +38,7 @@
 #+NAME: setup
 #+begin_src emacs-lisp :results silent :exports none
   (defun gen-icon-style (file &optional size)
-    (format "@@html:<img src=\"%s\" width=\"%s\" alt=\"\">@@"
+    (format "@@html:<img src=\"%s\" width=\"%s\" alt=\"\" class=\"icon\">@@"
   	  file (or size 50)))
   (defun gen-map (file &optional size)
     (format "@@html:<img src=\"%s\" width=\"%s\" alt=\"\" style=\"display:block; margin:0 auto;\">@@"
