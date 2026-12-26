@@ -93,7 +93,7 @@
 
 #+NAME: skills
 #+BEGIN_SRC sqlite :db "./res/skill_desc.db" :colnames no :var name="" :list :results html :exports none
-  SELECT '<button class="more" data-for="s' || rowid || '">$name</button>'
+  SELECT '<button class="more" data-for="s' || rowid || '">' || skill_name || '</button>'
   || '<span class="details" id="s' || rowid || '">'
   || replace(description, '@', '<br>' || '@' || '<br>')
   || '</span>'
@@ -163,7 +163,7 @@
   .details {
     position: absolute; top: 0; left: 0; z-index: 2147483647;
     display: block; box-sizing: border-box;
-    width: max-content; max-width: min(390px, 90vw); max-height: min(400px, 90vh);
+    width: max-content; max-width: min(500px, 90vw); max-height: min(400px, 90vh);
     padding: .75rem 1rem; border-radius: 6px;
     background: #222; color: #eee;
     box-shadow: 0 4px 16px rgba(0,0,0,.4);
@@ -237,11 +237,12 @@ call_ulc(n=1,dist=1200)
 This track's acceleration starts at 800m, which is right before the later half (804.5m) of the final corner.  
 Given the short length of the mid-race (as we'll see in the other Sprint tracks), there isn't space to gain
 large enough an advantage. Thus, it is critical to have a surplus of acceleration skills and speed carry-over
-leading into the Late Race (call_ts(dist=1200, n=2)). Effective inherited acceleration skills are
-{{{cs(Angling and Scheming)}}} {{{s-front-icon}}}, {{{cs(Shooting for Victory!)}}} {{{s-pace-icon}}} and {{{cs(Budding Blossom)}}}
-{{{s-pace-icon}}}{{{s-late-icon}}}.
+leading into the Late Race (call_ts(dist=1200, n=2)) as all the advantage gain is concentrated in this one area.
+Effective inherited acceleration skills are {{{cs(Angling and Scheming)}}} {{{s-front-icon}}},
+{{{cs(Shooting for Victory!)}}} {{{s-pace-icon}}} and {{{cs(Budding Blossom)}}}
+{{{s-pace-icon}}} {{{s-late-icon}}}.
 
-
+{{{cs(lead the charge!)}}}
 
 A table of high-effect inheritances and gold (and thus corresponding white) skills are give here:
 
