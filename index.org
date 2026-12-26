@@ -72,7 +72,7 @@
 #+MACRO: fukushima1800-map (eval (gen-map "./res/course_data/10402.png"))
 #+MACRO: tokyo1800-map (eval (gen-map "./res/course_data/10603.png"))
 #+MACRO: kyoto1600o-map (eval (gen-map "./res/course_data/10805.png"))
-#+MACRO: kyoto2200o-map (eval (gen-map "./res/course_data/10909.png"))
+#+MACRO: kyoto2200o-map (eval (gen-map "./res/course_data/10808.png"))
 #+MACRO: sapporo2000-map (eval (gen-map "./res/course_data/10104.png"))
 #+MACRO: tokyo2400-map (eval (gen-map "./res/course_data/10606.png"))
 #+MACRO: hanshin3000-map (eval (gen-map "./res/course_data/10909.png"))
