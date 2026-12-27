@@ -332,8 +332,8 @@ A table of high-effect inheritances and gold skills are given here:
 - Seeking the Pearl {{{s-pace-icon}}}: {{{c(The world is my oyster)}}}, {{{c(pearlescent danceoff)}}} and {{{c(i'm possible!)}}} provide a huge boon to her pacing throughout the race. Innate {{{headon}}} is also
   very nice to have, allowing borrows of the Yamanin Zephyr Guts card for {{{abreeze}}}. Although it has minor effect,
   {{{ustan}}} can potentially trigger at the early-mid race accel zone for carryover as well.
-- Yamanin Zephyr {{{s-pace-icon}}}: {{{c(as nature wills)}}} is a welcome speed carryover skill evo of {{{abreeze}}}. Bringing in {{{nan}}} through the K.S. Miracle Guts card
-  is very nice to have a really solid assortment of late race skills. {{{c(sunny breeze)}}} also gives a decent amount of accel throughout the
+- Yamanin Zephyr {{{s-pace-icon}}}: {{{c(as nature wills)}}} is a welcome speed carryover skill evo of {{{abreeze}}}, allowing her to bring in {{{nan}}} through the K.S. Miracle Guts card
+  to include a solid assortment of late race skills. {{{c(sunny breeze)}}} also gives a decent amount of accel throughout the
   late-race.
 
 *** Honourable Mentions
