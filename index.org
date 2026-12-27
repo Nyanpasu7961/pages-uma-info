@@ -38,11 +38,31 @@
 #+NAME: setup
 #+begin_src emacs-lisp :results silent :exports none
   (defun gen-icon-style (file &optional size)
-    (format "@@html:<img src=\"%s\" width=\"%s\" alt=\"\" class=\"icon\">@@"
-  	  file (or size 50)))
-  (defun gen-map (file &optional size)
-    (format "@@html:<img src=\"%s\" width=\"%s\" alt=\"\" style=\"display:block; margin:0 auto;\">@@"
-  	  file (or size 800)))
+      (format "@@html:<img src=\"%s\" width=\"%s\" alt=\"\" class=\"icon\">@@"
+    	  file (or size 50)))
+    (defun gen-map (file &optional size)
+      (format "@@html:<img src=\"%s\" width=\"%s\" alt=\"\" style=\"display:block; margin:0 auto;\">@@"
+    	  file (or size 800)))
+  (defun my/skill (name &optional i)
+    "Return an inline HTML popover for the skill called NAME.
+  I is the is_inherit value, defaulting to 0."
+    (let* ((inherit (cond ((numberp i) i)
+                          ((stringp i) (string-to-number i))
+                          (t 0)))
+           (db (sqlite-open (expand-file-name "./res/skill_desc.db")))
+           (row (car (sqlite-select
+                      db
+                      "SELECT rowid, skill_name, description FROM skills
+                       WHERE LOWER(skill_name) = LOWER(?) AND is_inherit = ? LIMIT 1"
+                      (list name inherit)))))
+      (sqlite-close db)
+      (if (not row)
+          name
+        (let* ((desc (string-replace "\r" "" (nth 2 row)))
+               (desc (string-replace "\n" "<br>" desc))
+               (desc (string-replace "@" "<br>@<br>" desc)))
+          (format "@@html:<button class=\"more\" data-for=\"s%s\">%s</button><span class=\"details\" id=\"s%s\">%s</span>@@"
+                  (nth 0 row) (nth 1 row) (nth 0 row) desc)))))
 #+end_src
 
 :STYLE_ICON:
@@ -92,16 +112,46 @@
 #+MACRO: chukyo1800-map (eval (gen-map "./res/course_data/10708.png"))
 :END:
 
-#+NAME: skills
-#+BEGIN_SRC sqlite :db "./res/skill_desc.db" :colnames no :var name="" :list :results html :exports none
-  SELECT '<button class="more" data-for="s' || rowid || '">' || skill_name || '</button>'
-  || '<span class="details" id="s' || rowid || '">'
-  || replace(description, '@', '<br>' || '@' || '<br>')
-  || '</span>'
-  FROM skills WHERE LOWER(skill_name) = LOWER('$name') LIMIT 1;
-#+END_SRC
+:SKILLS:
+#+MACRO: c (eval (my/skill $1))
+#+MACRO: fallr {{{c(Fall Runner ○)}}}
+#+MACRO: stddist {{{c(Standard Distance ○)}}}
 
-#+MACRO: cs call_skills(name="$1")
+#+MACRO: divspd {{{c(Divine Speed)}}}
+#+MACRO: lsc1 {{{c(Late Surger Corners ○)}}}
+#+MACRO: poc {{{c(Professor of Curvature)}}}
+#+MACRO: oyl {{{c(On Your Left!)}}}
+#+MACRO: turbspr {{{c(Turbo Sprint)}}}
+#+MACRO: abreeze {{{c(Ambitious Breeze)}}}
+#+MACRO: ihs {{{c(In High Spirits)}}}
+#+MACRO: nan {{{c(Neck and Neck)}}}
+#+MACRO: lsurge {{{c(Lightning Surge)}}}
+#+MACRO: rss {{{c(Razor-Sharp Steps)}}}
+#+MACRO: nsm {{{c(No Stopping Me!)}}}
+#+MACRO: hotpurs {{{c(Hot Pursuit)}}}
+#+MACRO: sharparc {{{c(Sharp Arc)}}}
+#+MACRO: escart {{{c(Escape Artist)}}}
+#+MACRO: spdstar {{{c(Speed Star)}}}
+#+MACRO: sadept {{{c(straightaway adept)}}}
+#+MACRO: nnav {{{c(nimble navigator)}}}
+#+MACRO: ustan {{{c(uma stan)}}}
+#+MACRO: headon {{{c(Head-On)}}}
+
+#+MACRO: tdifv {{{c(This Dance Is for Vittoria!)}}}
+#+MACRO: sfv {{{c(Shooting for Victory!)}}}
+#+MACRO: ditl {{{c(Dancing in the Leaves)}}}
+#+MACRO: kir {{{c(Keep it real.)}}}
+#+MACRO: ingu {{{c(I Never Goof Up!)}}}
+#+MACRO: tpulse {{{c(Triumphant Pulse)}}}
+
+#+MACRO: ci (eval (my/skill $1 1))
+#+MACRO: tpulsei {{{ci(Triumphant Pulse)}}}
+#+MACRO: lovi {{{ci(Lights of Vaudeville)}}}
+#+MACRO: sfvi {{{ci(Shooting for Victory!)}}}
+#+MACRO: rodi {{{ci(Angling and Scheming)}}}
+#+MACRO: bblossi {{{ci(Budding Blossom)}}}
+#+MACRO: sstari {{{ci(Shooting Star)}}}
+:END:
 
 
 #+MACRO: box @@html:<span class="box" style="display:block"><b>@@$1@@html:</b></span>@@
@@ -159,12 +209,12 @@
 
 #+begin_export html
 <style>
-  .more { color: #3b82f6; cursor: pointer; background: none; border: 0; font: inherit; }
+  .more { color: #3b82f6; cursor: pointer; background: none; padding: 0; border: 0; font: inherit; text-align: left;}
 
   .details {
     position: absolute; top: 0; left: 0; z-index: 2147483647;
     display: block; box-sizing: border-box;
-    width: max-content; max-width: min(500px, 90vw); max-height: min(400px, 90vh);
+    width: max-content; max-width: min(400px, 90vw); max-height: min(400px, 90vh);
     padding: .75rem 1rem; border-radius: 6px;
     background: #222; color: #eee;
     box-shadow: 0 4px 16px rgba(0,0,0,.4);
@@ -230,23 +280,70 @@ For further investigation into the tracks\, please go to https://uma.moe/tools/s
 
 * Sprint Racecourses
 ** Build Recommendations
+Assuming all 3 tracks are being built, building 2 umas is recommended to deal with different accel zone types - Track 1 and 3 are final corner
+and Track 2 are final straight. Fronts will be required to make 3 umas as there are not enough common green skills
+other than {{{stddist}}} (ALL) and {{{fallr}}} (Track 1&3).
+
 ** Track 1: Sapporo 1200m | {{{fall-icon}}} {{{cloudy-icon}}} Firm Right
 call_ulc(n=1,dist=1200)
 
 {{{sapporo1200-map}}}
 
-This track's acceleration starts at 800m, which is right before the later half (804.5m) of the final corner.  
-Given the short length of the mid-race (as we'll see in the other Sprint tracks), there isn't space to gain
-large enough an advantage. Thus, it is critical to have a surplus of acceleration skills and speed carry-over
+{{{box(No stat recommendations - ignore stam.)}}}
+
+*** Effective Skills
+
+This track's acceleration starts at 800m, which is right before the later half (804.5m) of the final corner.
+Given the short late part of the race, it is critical to have a surplus of acceleration skills and speed carryover
 leading into the Late Race (call_ts(dist=1200, n=2)) as all the advantage gain is concentrated in this one area.
-Effective inherited acceleration skills are {{{cs(Angling and Scheming)}}} {{{s-front-icon}}},
-{{{cs(Shooting for Victory!)}}} {{{s-pace-icon}}} and {{{cs(Budding Blossom)}}}
-{{{s-pace-icon}}}.
+Straight skills such as {{{sadept}}} are still effective, as they have the small potential for carryover
+in the early race on top of giving speed advantage. Corner skills should be given greater importance though.
 
-{{{cs(lead the charge!)}}}
+Effective inherited acceleration skills are {{{rodi}}} {{{s-front-icon}}},
+{{{sfvi}}} {{{s-pace-icon}}} and {{{bblossi}}}
+{{{s-pace-icon}}}. Despite lates not having effective accel inheritances, they make up for it with
+high effect gold skills with {{{c(lightning surge)}}} and {{{oyl}}} {{{s-late-icon}}}. Unfortunately, fronts and ends don't
+share that same fortune and have to resort to relying on generic accelerations such as {{{nsm}}} ({{{nnav}}}) and {{{turbspr}}} which
+may not proc properly.
+Pace chasers also have their selection of speed skills into the late race as well {{{abreeze}}}, {{{ihs}}} and {{{hotpurs}}}, in which their
+long duration provides a high chance of carryover.
 
-A table of high-effect inheritances and gold (and thus corresponding white) skills are give here:
+Overall, Pace Chasers have a significant advantage over other styles, due to the array of acceleration and carryover skills.
+Note that {{{c(meticulous measures)}}} has changed from 2nd anni to be a mid-race rather than late-race skill, so while it is still worth taking if available,
+it will not be as effective as the acceleration skills previously mentioned.
 
+A table of high-effect inheritances and gold skills are given here:
+
+| **Skill type**     | **Front** {{{s-front-icon}}}   | **Pace** {{{s-pace-icon}}}                          | **Late** {{{s-late-icon}}}          | **End** {{{s-end-icon}}}      | **ALL**                                                 |
+| Gold accel         |                                | {{{nan}}}                                           | {{{lsurge}}}{{{br}}}{{{oyl}}}       | {{{lsurge}}}{{{br}}}{{{rss}}} | {{{turbspr}}}{{{br}}}{{{nsm}}}                          |
+| Inherited accel    | {{{rodi}}}                     | {{{sfvi}}}{{{br}}}{{{bblossi}}}                     |                                     |                               | {{{sstari}}}                                            |
+| Gold velocity      | {{{ihs}}}{{{br}}} {{{escart}}} | {{{abreeze}}}{{{br}}}{{{ihs}}}{{{br}}}{{{hotpurs}}} | {{{hotpurs}}}{{{br}}}{{{sharparc}}} |                               | {{{poc}}}                                               |
+| Inherited Velocity |                                |                                                     |                                     |                               | Not important: {{{br}}} {{{tpulsei}}} {{{br}}} {{{lovi}}} |
+
+
+*** Recommended Umas
+- Aston Machan {{{s-front-icon}}}: She is the only Front Runner I would recommend, due to her innate {{{c(Raise the Pitch)}}} and {{{c(leave a footprint in your memory)}}} which provides her with incredible early
+  race and late race potential. Her ultimate {{{c(Silent Letter)}}} is also effectively exclusive to her, which could come up despite it's harsh activation conditions when front running her.
+  She can achieve astounding results even if solo frontrunning, given the short mid-race may not allow other umas to catch up to her excellent start.
+- Daiichi Ruby {{{s-late-icon}}}:  Her evos, {{{c(Always the Most Brilliant)}}} and {{{c(Ever Graceful)}}}, provide
+  a 0.15m/s Current Speed decrease for 1.8 and 2 seconds respectively. Her ult {{{c(Ever Supreme)}}} also gives a 0.05m/s Current Speed down for 5 seconds.
+  This makes her the only viable debuffer that does not include red skills in this track,
+  while having one of the most crucial Late Surger carryover and accels for the track. She also has {{{lsc1}}} helping with carryover.
+- Seeking the Pearl {{{s-pace-icon}}}: {{{c(The world is my oyster)}}}, {{{c(pearlescent danceoff)}}} and {{{c(i'm possible!)}}} provide a huge boon to her pacing throughout the race. Innate {{{headon}}} is also
+  very nice to have, allowing borrows of the Yamanin Zephyr Guts card for {{{abreeze}}}. Although it has minor effect,
+  {{{ustan}}} can potentially trigger at the early-mid race accel zone for carryover as well.
+- Yamanin Zephyr {{{s-pace-icon}}}: {{{c(as nature wills)}}} is a welcome speed carryover skill evo of {{{abreeze}}}. Bringing in {{{nan}}} through the K.S. Miracle Guts card
+  is very nice to have a really solid assortment of late race skills. {{{c(sunny breeze)}}} also gives a decent amount of accel throughout the
+  late-race.
+
+*** Honourable Mentions
+- Taiki Shuttle (Original) {{{s-pace-icon}}}: {{{sfv}}} applies on this track just right after the accel zone. Doesn't really have a lot of innate skills that are
+  applicable to this track. Would recommend using her on Mile tracks instead.
+- Tosen Jordan {{{s-pace-icon}}}: Sprint G. Can be run as Pace Chaser, especially given her {{{oyl}}} evo, {{{c(Lezzgo!)}}}. Also she’s just cool to me.
+- Meisho Doto (Original) {{{s-pace-icon}}}: Sprint G. {{{ingu}}} provides speed carryover and acceleration for 6 seconds. 4 second {{{spdstar}}} evo, {{{c(Right on the Dot)}}}, is also pretty good.
+- TM Opera O (Original) {{{s-pace-icon}}}: Sprint G. Her ult, {{{tdifv}}}, provides speed carryover into the late race for 6 seconds, supported with {{{spdstar}}}.
+- Gold City (Original) {{{s-late-icon}}}: Sprint F. Ult {{{kir}}} procs from 6-11th providing acceleration and has awkward proc timing. However, it does last for 7.2 seconds and thus has an effect. {{{oyl}}} is also in her kit.
+- Gold City (Festival) {{{s-late-icon}}}: Sprint F. Ult provides speed carryover and acceleration for 6 seconds. Proc conditions for her ult are a bit iffy and doesn’t really have any notable gold skills.
 
 ** Track 2: Chukyo 1200m | {{{summer-icon}}} {{{sunny-icon}}} Firm Left
 call_ulc(n=2,dist=1200)
