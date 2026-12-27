@@ -305,7 +305,7 @@ Effective inherited acceleration skills are {{{rodi}}} {{{s-front-icon}}},
 high effect gold skills with {{{c(lightning surge)}}} and {{{oyl}}} {{{s-late-icon}}}. Unfortunately, fronts and ends don't
 share that same fortune and have to resort to relying on generic accelerations such as {{{nsm}}} ({{{nnav}}}) and {{{turbspr}}} which
 may not proc properly.
-Pace chasers also have their selection of speed skills into the late race as well {{{abreeze}}}, {{{ihs}}} and {{{hotpurs}}}, in which their
+Pace Chasers also have their selection of speed skills into the late race as well {{{abreeze}}}, {{{ihs}}} and {{{hotpurs}}}, in which their
 long duration provides a high chance of carryover.
 
 Overall, Pace Chasers have a significant advantage over other styles, due to the array of acceleration and carryover skills.
