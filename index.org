@@ -315,8 +315,8 @@ it will not be as effective as the acceleration skills previously mentioned.
 A table of high-effect inheritances and gold skills are given here:
 
 | **Skill type**          | **Front** {{{s-front-icon}}} | **Pace** {{{s-pace-icon}}}                          | **Late** {{{s-late-icon}}}          | **End** {{{s-end-icon}}}      | **ALL**                                                   |
-| Gold Early-Mid Accel    | {{{c(Sea's Blessing)}}}      |                                                     |                                     |                               | {{{c(meticulous measures)}}}                              |
-| Gold Early-Mid Velocity | {{{escart}}}                 |                                                     |                                     |                               |                                                           |
+| Early-Mid Accel         | {{{c(Sea's Blessing)}}}      |                                                     |                                     |                               | {{{c(meticulous measures)}}}                              |
+| Early-Mid Velocity      | {{{escart}}}                 |                                                     |                                     |                               |                                                           |
 | Gold Late Accel         |                              | {{{nan}}}                                           | {{{lsurge}}}{{{br}}}{{{oyl}}}       | {{{lsurge}}}{{{br}}}{{{rss}}} | {{{turbspr}}}{{{br}}}{{{nsm}}}                            |
 | Inherited Late Accel    | {{{rodi}}}                   | {{{sfvi}}}{{{br}}}{{{bblossi}}}                     |                                     |                               | {{{sstari}}}                                              |
 | Gold Late Velocity      | {{{ihs}}}{{{br}}}            | {{{abreeze}}}{{{br}}}{{{ihs}}}{{{br}}}{{{hotpurs}}} | {{{hotpurs}}}{{{br}}}{{{sharparc}}} |                               | {{{poc}}}                                                 |
