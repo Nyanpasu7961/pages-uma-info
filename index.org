@@ -305,7 +305,7 @@ Effective inherited acceleration skills are {{{rodi}}} {{{s-front-icon}}},
 {{{sfvi}}} {{{s-front-icon}}} {{{s-pace-icon}}} and {{{bblossi}}}
 {{{s-front-icon}}} {{{s-pace-icon}}}. Note that fronts can use what would be pace inheritances as being in 3rd is significantly easier
 in a 12 uma race for fronts. Despite lates not having effective accel inheritances, they make up for it with
-high effect gold skills with {{{c(lightning surge)}}} and {{{oyl}}} {{{s-late-icon}}}. Unfortunately, ends don't
+high effect gold skills with {{{c(lightning surge)}}} and {{{oyl}}} {{{s-late-icon}}}. Ends don't
 share that same fortune and have to resort to relying on generic accelerations such as {{{nsm}}} ({{{nnav}}}) and {{{turbspr}}} which
 may not proc properly.
 Pace Chasers also have their selection of speed skills into the late race as well {{{abreeze}}}, {{{ihs}}} and {{{hotpurs}}}, in which their
