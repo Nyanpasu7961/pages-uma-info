@@ -322,7 +322,7 @@ A table of high-effect inheritances and gold skills are given here:
 
 
 *** Recommended Umas
-- Aston Machan {{{s-front-icon}}}: She is the only Front Runner I would recommend, due to her innate {{{c(Raise the Pitch)}}} and {{{c(leave a footprint in your memory)}}} which provides her with incredible early
+- Aston Machan {{{s-front-icon}}}: She is the only Front Runner that is recommended, due to her innate {{{c(Raise the Pitch)}}} and {{{c(leave a footprint in your memory)}}} which provides her with incredible early
   race and late race potential. Her ultimate {{{c(Silent Letter)}}} is also effectively exclusive to her, which could come up despite it's harsh activation conditions when front running her.
   She can achieve astounding results even if solo frontrunning, given the short mid-race may not allow other umas to catch up to her excellent start.
 - Daiichi Ruby {{{s-late-icon}}}:  Her evos, {{{c(Always the Most Brilliant)}}} and {{{c(Ever Graceful)}}}, provide
