@@ -224,7 +224,7 @@ document.addEventListener("click", (e) => {
 This is a reference document for course data on the Uma Legends Cup Jan 2027 used for sketching out uma builds
 and writing further specific notes about the track.
 
-{{{box(All red skills are **banned**. Popover includes actual position for skills with the ~order_rate~ condition accounting for a 15-position race.
+{{{box(All red skills are **banned**. Popover includes actual position for skills with the ~order_rate~ condition accounting for a 12-position race.
 For further investigation into the tracks\, please go to https://uma.moe/tools/skill-explorer to see effective skills.)}}}
 
 
