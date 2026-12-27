@@ -315,9 +315,9 @@ it will not be as effective as the acceleration skills previously mentioned.
 A table of high-effect inheritances and gold skills are given here:
 
 | **Skill type**     | **Front** {{{s-front-icon}}}   | **Pace** {{{s-pace-icon}}}                          | **Late** {{{s-late-icon}}}          | **End** {{{s-end-icon}}}      | **ALL**                                                 |
-| Gold accel         |                                | {{{nan}}}                                           | {{{lsurge}}}{{{br}}}{{{oyl}}}       | {{{lsurge}}}{{{br}}}{{{rss}}} | {{{turbspr}}}{{{br}}}{{{nsm}}}                          |
-| Inherited accel    | {{{rodi}}}                     | {{{sfvi}}}{{{br}}}{{{bblossi}}}                     |                                     |                               | {{{sstari}}}                                            |
-| Gold velocity      | {{{ihs}}}{{{br}}} {{{escart}}} | {{{abreeze}}}{{{br}}}{{{ihs}}}{{{br}}}{{{hotpurs}}} | {{{hotpurs}}}{{{br}}}{{{sharparc}}} |                               | {{{poc}}}                                               |
+| Gold Accel         |                                | {{{nan}}}                                           | {{{lsurge}}}{{{br}}}{{{oyl}}}       | {{{lsurge}}}{{{br}}}{{{rss}}} | {{{turbspr}}}{{{br}}}{{{nsm}}}                          |
+| Inherited Accel    | {{{rodi}}}                     | {{{sfvi}}}{{{br}}}{{{bblossi}}}                     |                                     |                               | {{{sstari}}}                                            |
+| Gold Velocity      | {{{ihs}}}{{{br}}} {{{escart}}} | {{{abreeze}}}{{{br}}}{{{ihs}}}{{{br}}}{{{hotpurs}}} | {{{hotpurs}}}{{{br}}}{{{sharparc}}} |                               | {{{poc}}}                                               |
 | Inherited Velocity |                                |                                                     |                                     |                               | Not important: {{{br}}} {{{tpulsei}}} {{{br}}} {{{lovi}}} |
 
 
