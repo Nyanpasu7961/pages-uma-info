@@ -273,7 +273,8 @@ document.addEventListener("click", (e) => {
 
 This is a reference document for course data on the Uma Legends Cup Jan 2027 used for sketching out uma builds
 and writing further specific notes about the track. Generic skills that are applicable and impactful to all tracks
-such as {{{c(divine speed)}}} and {{{c(groundwork)}}} for fronts will not be discussed.
+such as {{{c(divine speed)}}} and {{{c(groundwork)}}} for fronts will not be discussed unless exceptions to their
+inclusion arise.
 
 {{{box(All red skills are **banned**. Popover includes actual position for skills with the ~order_rate~ condition accounting for a 12-position race.
 For further investigation into the tracks\, please go to https://uma.moe/tools/skill-explorer to see effective skills.)}}}
