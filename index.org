@@ -280,7 +280,7 @@ For further investigation into the tracks\, please go to https://uma.moe/tools/s
 
 * Sprint Racecourses
 ** Build Recommendations
-Assuming all 3 tracks are being built, building 2 umas is recommended to deal with different accel zone types - Track 1 and 3 are final corner
+Assuming all 3 tracks are being built for, building 2 umas is recommended to deal with different accel zone types - Track 1 and 3 are final corner
 and Track 2 are final straight. Fronts will be required to make 3 umas as there are not enough common green skills
 other than {{{stddist}}} (ALL) and {{{fallr}}} (Track 1&3).
 
