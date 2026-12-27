@@ -272,7 +272,8 @@ document.addEventListener("click", (e) => {
 #+end_export
 
 This is a reference document for course data on the Uma Legends Cup Jan 2027 used for sketching out uma builds
-and writing further specific notes about the track.
+and writing further specific notes about the track. Generic skills that are applicable and impactful to all tracks
+such as {{{c(divine speed)}}} and {{{c(groundwork)}}} will not be discussed.
 
 {{{box(All red skills are **banned**. Popover includes actual position for skills with the ~order_rate~ condition accounting for a 12-position race.
 For further investigation into the tracks\, please go to https://uma.moe/tools/skill-explorer to see effective skills.)}}}
@@ -316,7 +317,7 @@ A table of high-effect inheritances and gold skills are given here:
 
 | **Skill type**          | **Front** {{{s-front-icon}}} | **Pace** {{{s-pace-icon}}}                          | **Late** {{{s-late-icon}}}          | **End** {{{s-end-icon}}}      | **ALL**                                                   |
 | Early-Mid Accel         | {{{c(Sea's Blessing)}}}      |                                                     |                                     |                               | {{{c(meticulous measures)}}}                              |
-| Early-Mid Velocity      | {{{escart}}}                 |                                                     |                                     |                               |                                                           |
+| Early-Mid Velocity      |                              |                                                     |                                     |                               |                                                           |
 | Gold Late Accel         |                              | {{{nan}}}                                           | {{{lsurge}}}{{{br}}}{{{oyl}}}       | {{{lsurge}}}{{{br}}}{{{rss}}} | {{{turbspr}}}{{{br}}}{{{nsm}}}                            |
 | Inherited Late Accel    | {{{rodi}}}                   | {{{sfvi}}}{{{br}}}{{{bblossi}}}                     |                                     |                               | {{{sstari}}}                                              |
 | Gold Late Velocity      | {{{ihs}}}{{{br}}}            | {{{abreeze}}}{{{br}}}{{{ihs}}}{{{br}}}{{{hotpurs}}} | {{{hotpurs}}}{{{br}}}{{{sharparc}}} |                               | {{{poc}}}                                                 |
