@@ -142,6 +142,7 @@
 #+MACRO: downspeed {{{c(downhill speedster)}}}
 #+MACRO: ftbrink {{{c(from the brink)}}}
 #+MACRO: eshadow {{{c(encroaching shadow)}}}
+#+MACRO: cc15m {{{c(15,000,000 CC)}}}
 
 #+MACRO: tdifv {{{c(This Dance Is for Vittoria!)}}}
 #+MACRO: sfv {{{c(Shooting for Victory!)}}}
@@ -422,7 +423,7 @@ A table of high-effect inheritances and gold skills are given here:
 | Early-Mid Velocity      |                                                       |                               | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{ustan}}}              |
 | Gold Late Accel         | {{{nsm}}}                                             |                               | {{{ddesc}}}                        | {{{ftbrink}}} {{{br}}} {{{oyl}}}   | {{{ftbrink}}}            |
 | Inherited Late Accel    | {{{sstari}}}                                          | {{{rodi}}}{{{br}}}{{{botbi}}} | {{{mpabi}}}                        | {{{mpabi}}}                        | {{{mpabi}}}              |
-| Gold Late Velocity      | {{{poc}}} {{{br}}} {{{downspeed}}}                    |                               |                                    |                                    |                          |
+| Gold Late Velocity      | {{{poc}}} {{{br}}} {{{downspeed}}}                    |                               |                                    | {{{cc15m}}}                        |                          |
 | Inherited Late Velocity | {{{lovi}}} {{{br}}} {{{tpulsei}}} {{{br}}} {{{bobi}}} |                               |                                    |                                    |                          |
 
 
