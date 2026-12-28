@@ -136,6 +136,7 @@
 #+MACRO: stddist {{{c(Standard Distance ○)}}}
 
 #+MACRO: divspd {{{c(Divine Speed)}}}
+#+MACRO: pcc1 {{{c(pace chaser corners ○)}}}
 #+MACRO: lsc1 {{{c(Late Surger Corners ○)}}}
 #+MACRO: poc {{{c(Professor of Curvature)}}}
 #+MACRO: oyl {{{c(On Your Left!)}}}
@@ -164,6 +165,7 @@
 #+MACRO: prup {{{c(prudent positioning)}}}
 #+MACRO: gw {{{c(groundwork)}}}
 #+MACRO: ttl {{{c(taking the lead)}}}
+#+MACRO: dom {{{c(Dominator)}}}
 
 #+MACRO: tdifv {{{c(This Dance Is for Vittoria!)}}}
 #+MACRO: sfv {{{c(Shooting for Victory!)}}}
@@ -511,11 +513,11 @@ A table of high-effect inheritances and gold skills are given here:
 - XOguri {{{s-pace-icon}}}: Has proc of her ult {{{festm}}} just before the late race, providing speed carryover and acceleration. May need to forego
   {{{divspd}}} due to ult proc requirements. Can include {{{c(u=ma2)}}} as a 4th recovery which will activate {{{diff(1467, 1300)}}}m before the late race,
   making her very consistent but losing a lot of power from her ult.
-- Tokai Teio (Original) {{{s-pace-icon}}}:
 - Mr C.B. {{{s-end-icon}}}: While {{{eshadow}}} is not relevant, she still has a powerful gold skill, {{{c(beautiful form)}}}, that no
   other uma has. This is a 0.35m/s Current Speed skill that activates at the third corner, perfect for speed carryover and effective in the accel zone.
   Her {{{c(lyrical journey)}}} is a solid skill to keep up with the pack, especially given the front dominance of this track making it effectively
   better {{{c(anchors aweigh!)}}}.
+- Tokai Teio (Original) {{{s-pace-icon}}}:
 - Mejiro Ryan (Valentine) {{{s-pace-icon}}}: As mentioned in the previous section, her gold skills provide a speed carryover in {{{c(Master of Declines)}}} and acceleration in {{{ddesc}}}. The
   respective evos {{{c(helping grant your dream)}}} and {{{c(give you a taste of glory)}}}, provide greater mobility just before the late race.
   On top of this her ult, {{{c(a warm cup for you)}}}, provides an acceleration and carryover on the downhill.
@@ -527,11 +529,17 @@ A table of high-effect inheritances and gold skills are given here:
 :CUSTOM_ID: medium-racecourses-track-1-kyoto-2200m-outer-honourable-mentions
 :END:
 - Silence Suzuka {{{s-front-icon}}} {{{s-runaway-icon}}}: Assuming there are no other Runaways, she will survive at around 1050 Stamina {{{stam-icon}}} + 2 Gold recoveries
-  with an 80% chance of full spurt at 1500{{{speed-icon}}}/x{{{stam-icon}}}/1000{{{power-icon}}}/700{{{guts-icon}}}/1200{{{wit-icon}}} on this track. This contrasts
+  with an 80% chance of full spurt when given stats 1500{{{speed-icon}}}/x{{{stam-icon}}}/1000{{{power-icon}}}/700{{{guts-icon}}}/1200{{{wit-icon}}} on this track. This contrasts
   with CM23, where in CM23 she could run with relative ease with 1000 Stamina {{{stam-icon}}}, as this Kyoto 2200's downhill section is significantly shorter which increases stamina consumption rate greatly.
   As a result, the 1/2 gold skill deficit greatly reduces her chances of taking advantage in the early-mid race and most likely relegated to support for Kitasan to set up catapult. In
   a 12-person format where position is key for individual umas, it will be unlikely to see her be used as a Runaway for this track. She can be used
   as a Front Runner but there are better options such as Mihono Bourbon (Valentine).
+- Symboli Rudolf {{{s-pace-icon}}}: {{{dom}}} in her kit evolves into a strong 0.45 Current Speed skill, {{{c(eyes of an emperor)}}},
+  activated within the late race. With access to {{{poc}}} (evo {{{c(unquestioned might)}}}) and {{{pcc1}}}, she has solid mid-late
+  game potential.
+- Eishin Flash (Valentine) {{{s-late-icon}}}: Similar to Rudolf, {{{dom}}} has evolved into an extremely powerful
+  0.35 Current Speed skills. In combination with her plethora of Late-style mid-race skills, she can really cook
+  up a velocity skill soup providing incredible mid-late potential. 
 - Rice Shower (Original) {{{s-pace-icon}}}: Her evo {{{c(Heroic Determination)}}}, gives her a version of {{{ddesc}}} with 0.15 Current Speed which is about the extent
   of her advantages. As with any Pace on this track, she does have the ability to trigger {{{nsm}}} easily due
   to the heavy Front composition.
