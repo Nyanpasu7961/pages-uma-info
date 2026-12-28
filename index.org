@@ -136,6 +136,9 @@
 #+MACRO: nnav {{{c(nimble navigator)}}}
 #+MACRO: ustan {{{c(uma stan)}}}
 #+MACRO: headon {{{c(Head-On)}}}
+#+MACRO: ddesc {{{c(determined descent)}}}
+#+MACRO: t7s {{{c(triple 7s)}}}
+#+MACRO: downspeed {{{c(downhill speedster)}}}
 
 #+MACRO: tdifv {{{c(This Dance Is for Vittoria!)}}}
 #+MACRO: sfv {{{c(Shooting for Victory!)}}}
@@ -143,6 +146,9 @@
 #+MACRO: kir {{{c(Keep it real.)}}}
 #+MACRO: ingu {{{c(I Never Goof Up!)}}}
 #+MACRO: tpulse {{{c(Triumphant Pulse)}}}
+#+MACRO: bob {{{c(Barcarole of Blessings)}}}
+#+MACRO: botb {{{c(Bring on the Banquet!)}}}
+#+MACRO: festm {{{c(Festive Miracle)}}}
 
 #+MACRO: ci (eval (my/skill $1 1))
 #+MACRO: tpulsei {{{ci(Triumphant Pulse)}}}
@@ -151,8 +157,13 @@
 #+MACRO: rodi {{{ci(Angling and Scheming)}}}
 #+MACRO: bblossi {{{ci(Budding Blossom)}}}
 #+MACRO: sstari {{{ci(Shooting Star)}}}
+#+MACRO: bobi {{{ci(Barcarole of Blessings)}}}
+#+MACRO: mpabi {{{ci(moving past\, and beyond)}}}
+#+MACRO: botbi {{{ci(Bring on the Banquet!)}}}
 :END:
 
+#+MACRO: diff (eval (number-to-string (- (string-to-number $1) (string-to-number $2))))
+#+MACRO: pct (eval (format "%.2f" (/ (* 100.0 (- (string-to-number $1) (string-to-number $2))) (- (string-to-number $3) (string-to-number $2)))))
 
 #+MACRO: box @@html:<span class="box" style="display:block"><b>@@$1@@html:</b></span>@@
 #+NAME: ulc
@@ -166,7 +177,7 @@
                    ("guts" (cons "guts" "Guts"))
                    ("wit" (cons "wit" "Wit")))))
          (stats (delq nil (mapcar icon (split-string threshold "/" t)))))
-    (format "<div class=\"box\"><b>Featured in rounds: %s</b><br><br>%s%s</div>"
+    (format "<div class=\"box\"><b>Featured in rounds: %s</b><br><br>%s<br>%s%s</div>"
             (pcase n
               (1 "Upper Bracket 1, Lower Bracket 1-3")
               (2 "Upper Bracket 2, Lower Bracket 4, 5, Finals")
@@ -183,6 +194,8 @@
                ("Late Race" ,(/ 2.0 3) ,(/ 5.0 6))
                ("Last Spurt" ,(/ 5.0 6) 1))
              "<br>")
+  	  (format "Triple 7s Activation: %dm (%d)"
+  		  (- dist 777) (- (- dist 777) (funcall pos (/ 2.0 3))))
             (if stats
                 (concat "<br><br>Threshold: "
                         (mapconcat
@@ -384,6 +397,38 @@ call_ulc(n=3,dist=1600,threshold="speed")
 call_ulc(n=1,dist=2200,threshold="speed")
 
 {{{kyoto2200o-map}}}
+
+*** Effective Skills
+
+This track's acceleration starts at 1467m in the later half of the 3rd corner, {{{diff(1467, 1375)}}}m after the sole downhill starts. This means the pace exclusive {{{ddesc}}} {{{s-pace-icon}}} is an impactful skill, having a 90% chance of being effective, providing innate accelerations
+to Rice Shower (Original), Fine Motion (Original) and Mejiro Ryan (Valentine). This is obtainable via the Nishino Flower wit card, although it will provide
+very low stat output with its 0 Training Effectiveness. In addition to {{{ddesc}}}, Mejiro Ryan (Valentine) has access to new skill, {{{c(Master of Declines)}}} (white: {{{downspeed}}}) which has a
+{{{pct(1467, 1375, 1525)}}}% chance as potential 2.4s speed carryover. {{{t7s}}} and {{{c(After-School Stroll)}}} are recoveries which will activate just before the late-race, so
+XOguri {{{s-pace-icon}}} has an effective proc in her ult {{{festm}}}. One disadvantage is to foregoing {{{divspd}}}
+as it may force the ult proc during the mid race {{{pct(1467, 1100, 2200)}}}% of the time.
+
+Effective inherited acceleration skills are {{{botbi}}}, {{{rodi}}}, {{{ci(A Warm cup for you)}}} {{{s-front-icon}}} and {{{mpabi}}} {{{s-pace-icon}}} {{{s-late-icon}}} {{{s-end-icon}}}.
+{{{c(Solid Strike)}}} would be an effective speed carryover and accel but given the plethora of front/Runaway choices, 12-person lobby and the existence of Kitasan Black (NY) with her {{{botb}}},
+the activation requirements are too harsh and should **NOT** be picked. Pace Chasers also don't have effective inherits as {{{ci(A Warm Cup for You)}}} and {{{botbi}}} have too harsh a requirement
+because of the same factors. {{{mpabi}}} (6-8th) is fine for Pace, assuming Fronts become a dominant force for this track.
+
+
+| **Skill type**          | **Front** {{{s-front-icon}}}  | **Pace** {{{s-pace-icon}}}         | **Late** {{{s-late-icon}}}         | **End** {{{s-end-icon}}} | **ALL**                            |
+| Early-Mid Accel         |                               |                                    |                                    |                          |                                    |
+| Early-Mid Velocity      |                               | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{ustan}}}              |                                    |
+| Gold Late Accel         |                               | {{{ddesc}}}                        | {{{lsurge}}}{{{br}}}{{{oyl}}}      |                          | {{{nsm}}}                          |
+| Inherited Late Accel    | {{{rodi}}}{{{br}}}{{{botbi}}} | {{{mpabi}}}                        | {{{mpabi}}}                        | {{{mpabi}}}              | {{{sstari}}}                       |
+| Gold Late Velocity      |                               |                                    |                                    |                          | {{{poc}}} {{{br}}} {{{downspeed}}} |
+| Inherited Late Velocity | {{{bobi}}}                    | {{{bobi}}}                         |                                    |                          | {{{lovi}}} {{{br}}} {{{tpulsei}}}  |
+
+
+*** Recommended Umas
+
+
+*** Honourable Mentions
+
+*** Team Composition Notes
+As Runaways are viable for this course, in particular Silence Suzuka, it is important
 
 ** Track 2: Sapporo 2000m | {{{winter-icon}}} {{{cloudy-icon}}} Good Right
 call_ulc(n=2,dist=2000,threshold="power")
