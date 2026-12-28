@@ -74,6 +74,7 @@
 #+MACRO: s-late-icon (eval (gen-icon-style "./res/style_late.svg" 20))
 #+MACRO: end-icon (eval (gen-icon-style "./res/style_end.svg"))
 #+MACRO: s-end-icon (eval (gen-icon-style "./res/style_end.svg" 20))
+#+MACRO: s-runaway-icon (eval (gen-icon-style "./res/runaway.png" 20))
 
 #+MACRO: speed-icon (eval (gen-icon-style "./res/speed.svg" 20))
 #+MACRO: stam-icon (eval (gen-icon-style "./res/stamina.svg" 20))
@@ -139,6 +140,8 @@
 #+MACRO: ddesc {{{c(determined descent)}}}
 #+MACRO: t7s {{{c(triple 7s)}}}
 #+MACRO: downspeed {{{c(downhill speedster)}}}
+#+MACRO: ftbrink {{{c(from the brink)}}}
+#+MACRO: eshadow {{{c(encroaching shadow)}}}
 
 #+MACRO: tdifv {{{c(This Dance Is for Vittoria!)}}}
 #+MACRO: sfv {{{c(Shooting for Victory!)}}}
@@ -330,13 +333,13 @@ it will not be as effective as the acceleration skills previously mentioned.
 
 A table of high-effect inheritances and gold skills are given here:
 
-| **Skill type**          | **Front** {{{s-front-icon}}}                      | **Pace** {{{s-pace-icon}}}                          | **Late** {{{s-late-icon}}}          | **End** {{{s-end-icon}}}      | **ALL**                                                   |
-| Early-Mid Accel         | {{{c(Sea's Blessing)}}}                           |                                                     |                                     |                               | {{{c(meticulous measures)}}}                              |
-| Early-Mid Velocity      |                                                   |                                                     |                                     |                               |                                                           |
-| Gold Late Accel         |                                                   | {{{nan}}}                                           | {{{lsurge}}}{{{br}}}{{{oyl}}}       | {{{lsurge}}}{{{br}}}{{{rss}}} | {{{turbspr}}}{{{br}}}{{{nsm}}}                            |
-| Inherited Late Accel    | {{{rodi}}}{{{br}}}{{{sfvi}}}{{{br}}}{{{bblossi}}} | {{{sfvi}}}{{{br}}}{{{bblossi}}}                     |                                     |                               | {{{sstari}}}                                              |
-| Gold Late Velocity      | {{{ihs}}}{{{br}}}                                 | {{{abreeze}}}{{{br}}}{{{ihs}}}{{{br}}}{{{hotpurs}}} | {{{hotpurs}}}{{{br}}}{{{sharparc}}} |                               | {{{poc}}}                                                 |
-| Inherited Late Velocity |                                                   |                                                     |                                     |                               | Not important: {{{br}}} {{{tpulsei}}} {{{br}}} {{{lovi}}} |
+| **Skill type**          | **ALL**                                                   | **Front** {{{s-front-icon}}}                      | **Pace** {{{s-pace-icon}}}                          | **Late** {{{s-late-icon}}}          | **End** {{{s-end-icon}}}      |
+| Early-Mid Accel         | {{{c(meticulous measures)}}}                              | {{{c(Sea's Blessing)}}}                           |                                                     |                                     |                               |
+| Early-Mid Velocity      |                                                           |                                                   |                                                     |                                     |                               |
+| Gold Late Accel         | {{{turbspr}}}{{{br}}}{{{nsm}}}                            |                                                   | {{{nan}}}                                           | {{{lsurge}}}{{{br}}}{{{oyl}}}       | {{{lsurge}}}{{{br}}}{{{rss}}} |
+| Inherited Late Accel    | {{{sstari}}}                                              | {{{rodi}}}{{{br}}}{{{sfvi}}}{{{br}}}{{{bblossi}}} | {{{sfvi}}}{{{br}}}{{{bblossi}}}                     |                                     |                               |
+| Gold Late Velocity      | {{{poc}}}                                                 | {{{ihs}}}{{{br}}}                                 | {{{abreeze}}}{{{br}}}{{{ihs}}}{{{br}}}{{{hotpurs}}} | {{{hotpurs}}}{{{br}}}{{{sharparc}}} |                               |
+| Inherited Late Velocity | Not important: {{{br}}} {{{tpulsei}}} {{{br}}} {{{lovi}}} |                                                   |                                                     |                                     |                               |
 
 
 *** Recommended Umas
@@ -409,26 +412,36 @@ as it may force the ult proc during the mid race {{{pct(1467, 1100, 2200)}}}% of
 
 Effective inherited acceleration skills are {{{botbi}}}, {{{rodi}}}, {{{ci(A Warm cup for you)}}} {{{s-front-icon}}} and {{{mpabi}}} {{{s-pace-icon}}} {{{s-late-icon}}} {{{s-end-icon}}}.
 {{{c(Solid Strike)}}} would be an effective speed carryover and accel but given the plethora of front/Runaway choices, 12-person lobby and the existence of Kitasan Black (NY) with her {{{botb}}},
-the activation requirements are too harsh and should **NOT** be picked. Pace Chasers also don't have effective inherits as {{{ci(A Warm Cup for You)}}} and {{{botbi}}} have too harsh a requirement
-because of the same factors. {{{mpabi}}} (6-8th) is fine for Pace, assuming Fronts become a dominant force for this track.
+the activation requirements are too harsh and should **NOT** be picked. Pace Chasers also don't have inherits such as {{{ci(A Warm Cup for You)}}} and {{{botbi}}} have too harsh a requirement
+because of the same factors. While unreliable at times, {{{mpabi}}} (6-8th) is fine for Pace, assuming Fronts become a dominant force for this track.
 
+A table of high-effect inheritances and gold skills are given here:
 
-| **Skill type**          | **Front** {{{s-front-icon}}}  | **Pace** {{{s-pace-icon}}}         | **Late** {{{s-late-icon}}}         | **End** {{{s-end-icon}}} | **ALL**                            |
-| Early-Mid Accel         |                               |                                    |                                    |                          |                                    |
-| Early-Mid Velocity      |                               | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{ustan}}}              |                                    |
-| Gold Late Accel         |                               | {{{ddesc}}}                        | {{{lsurge}}}{{{br}}}{{{oyl}}}      |                          | {{{nsm}}}                          |
-| Inherited Late Accel    | {{{rodi}}}{{{br}}}{{{botbi}}} | {{{mpabi}}}                        | {{{mpabi}}}                        | {{{mpabi}}}              | {{{sstari}}}                       |
-| Gold Late Velocity      |                               |                                    |                                    |                          | {{{poc}}} {{{br}}} {{{downspeed}}} |
-| Inherited Late Velocity |                               |                                    |                                    |                          | {{{lovi}}} {{{br}}} {{{tpulsei}}} {{{br}}} {{{bobi}}} |
+| **Skill type**          | **ALL**                                               | **Front** {{{s-front-icon}}}  | **Pace** {{{s-pace-icon}}}         | **Late** {{{s-late-icon}}}         | **End** {{{s-end-icon}}} |
+| Early-Mid Accel         |                                                       |                               |                                    |                                    |                          |
+| Early-Mid Velocity      |                                                       |                               | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{ustan}}}              |
+| Gold Late Accel         | {{{nsm}}}                                             |                               | {{{ddesc}}}                        |   {{{ftbrink}}} {{{br}}} {{{oyl}}}         | {{{ftbrink}}}            |
+| Inherited Late Accel    | {{{sstari}}}                                          | {{{rodi}}}{{{br}}}{{{botbi}}} | {{{mpabi}}}                        | {{{mpabi}}}                        | {{{mpabi}}}              |
+| Gold Late Velocity      | {{{poc}}} {{{br}}} {{{downspeed}}}                    |                               |                                    |                                    |                          |
+| Inherited Late Velocity | {{{lovi}}} {{{br}}} {{{tpulsei}}} {{{br}}} {{{bobi}}} |                               |                                    |                                    |                          |
 
 
 *** Recommended Umas
-
-
+- Kitasan Black (Festival) {{{s-front-icon}}}: The de facto uma for Medium tracks from CM23 onwards, she dominates with her
+  {{{botb}}} ult along with her solid early and mid race evos.
+- Silence Suzuka {{{s-front-icon}}} {{{s-runaway-icon}}}: 
+- XOguri {{{s-pace-icon}}}: Has proc of her ult {{{festm}}} just before the late race, providing speed carryover and acceleration. May need to forego
+  {{{divspd}}} due to ult proc requirements.
+- Rice Shower (Original) {{{s-pace-icon}}}:
+- Mejiro Ryan (Valentine) {{{s-pace-icon}}}:
+- Mr C.B. {{{s-end-icon}}}: While {{{eshadow}}} is not relevant, she still has a powerful gold skill, {{{c(beautiful form)}}}, that no
+  other uma has. This is a Current Speed skill that activates at the third corner, perfect for speed carryover and effective in the accel zone.
+  Her {{{c(lyrical journey)}}} is a solid skill to keep up with the pack, especially given the front dominance of this track which will usually
+  be better {{{c(anchors aweigh!)}}}.
+  
 *** Honourable Mentions
 
 *** Team Composition Notes
-As Runaways are viable for this course, in particular Silence Suzuka, it is important
 
 ** Track 2: Sapporo 2000m | {{{winter-icon}}} {{{cloudy-icon}}} Good Right
 call_ulc(n=2,dist=2000,threshold="power")
