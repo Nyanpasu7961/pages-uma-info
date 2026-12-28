@@ -163,6 +163,7 @@
 #+MACRO: dodged {{{c(Dodging Danger)}}}
 #+MACRO: prup {{{c(prudent positioning)}}}
 #+MACRO: gw {{{c(groundwork)}}}
+#+MACRO: ttl {{{c(taking the lead)}}}
 
 #+MACRO: tdifv {{{c(This Dance Is for Vittoria!)}}}
 #+MACRO: sfv {{{c(Shooting for Victory!)}}}
@@ -506,15 +507,20 @@ A table of high-effect inheritances and gold skills are given here:
   {{{botb}}} ult along with her solid early and mid race evos. She has innate {{{gw}}}, {{{dodged}}} and {{{prup}}}, making her
   one of the easiest Medium umas to build aside from her career. As such, it is safe to assume all other teams will include her
   on this track.
+- Mihono Bourbon (Valentine) {{{s-front-icon}}}: Seen her multiple times, good kit, good ult. Not much to really say except she's good and easy to build for this track.
 - XOguri {{{s-pace-icon}}}: Has proc of her ult {{{festm}}} just before the late race, providing speed carryover and acceleration. May need to forego
-  {{{divspd}}} due to ult proc requirements.
-- Rice Shower (Original) {{{s-pace-icon}}}:
+  {{{divspd}}} due to ult proc requirements. Can include {{{c(u=ma2)}}} as a 4th recovery which will activate {{{diff(1467, 1300)}}}m before the late race,
+  making her very consistent but losing a lot of power from her ult.
 - Tokai Teio (Original) {{{s-pace-icon}}}:
-- Mejiro Ryan (Valentine) {{{s-pace-icon}}}:
 - Mr C.B. {{{s-end-icon}}}: While {{{eshadow}}} is not relevant, she still has a powerful gold skill, {{{c(beautiful form)}}}, that no
-  other uma has. This is a Current Speed skill that activates at the third corner, perfect for speed carryover and effective in the accel zone.
+  other uma has. This is a 0.35m/s Current Speed skill that activates at the third corner, perfect for speed carryover and effective in the accel zone.
   Her {{{c(lyrical journey)}}} is a solid skill to keep up with the pack, especially given the front dominance of this track making it effectively
   better {{{c(anchors aweigh!)}}}.
+- Mejiro Ryan (Valentine) {{{s-pace-icon}}}: As mentioned in the previous section, her gold skills provide a speed carryover in {{{c(Master of Declines)}}} and acceleration in {{{ddesc}}}. The
+  respective evos {{{c(helping grant your dream)}}} and {{{c(give you a taste of glory)}}}, provide greater mobility just before the late race.
+  On top of this her ult, {{{c(a warm cup for you)}}}, provides an acceleration and carryover on the downhill.
+  This may not activate consistently given the 12-person Front-heavy compositions on this track, but it's
+  nice to have nonetheless.
   
 *** Honourable Mentions
 :PROPERTIES:
@@ -523,13 +529,19 @@ A table of high-effect inheritances and gold skills are given here:
 - Silence Suzuka {{{s-front-icon}}} {{{s-runaway-icon}}}: Assuming there are no other Runaways, she will survive at around 1050 Stamina {{{stam-icon}}} + 2 Gold recoveries
   with an 80% chance of full spurt at 1500{{{speed-icon}}}/x{{{stam-icon}}}/1000{{{power-icon}}}/700{{{guts-icon}}}/1200{{{wit-icon}}} on this track. This contrasts
   with CM23, where in CM23 she could run with relative ease with 1000 Stamina {{{stam-icon}}}, as this Kyoto 2200's downhill section is significantly shorter which increases stamina consumption rate greatly.
-  As a result, the 2 gold skill deficit greatly reduces her chances of taking advantage in the early-mid race and most likely relegated to support for Kitasan to set up catapult. In
-  a 12-person format where position is key for individual umas, it will be unlikely to see her be used for this track.
+  As a result, the 1/2 gold skill deficit greatly reduces her chances of taking advantage in the early-mid race and most likely relegated to support for Kitasan to set up catapult. In
+  a 12-person format where position is key for individual umas, it will be unlikely to see her be used as a Runaway for this track. She can be used
+  as a Front Runner but there are better options such as Mihono Bourbon (Valentine).
+- Rice Shower (Original) {{{s-pace-icon}}}: Her evo {{{c(Heroic Determination)}}}, gives her a version of {{{ddesc}}} with 0.15 Current Speed which is about the extent
+  of her advantages. As with any Pace on this track, she does have the ability to trigger {{{nsm}}} easily due
+  to the heavy Front composition.
 
 *** Team Composition Notes
 :PROPERTIES:
 :CUSTOM_ID: medium-racecourses-track-1-kyoto-2200m-outer-team-composition-notes
 :END:
+The above sections for this track assume Kitasan Black (NY) {{{front-icon}}} will be used for this track, meaning at least the
+first 4 slots of the race are already reserved, varying depending on failed {{{ttl}}} and {{{gw}}} procs. 
 
 ** Track 2: Sapporo 2000m | {{{winter-icon}}} {{{cloudy-icon}}} Good Right
 :PROPERTIES:
