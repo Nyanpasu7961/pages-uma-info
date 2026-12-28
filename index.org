@@ -407,7 +407,7 @@ This track's acceleration starts at 1467m in the later half of the 3rd corner, {
 to Rice Shower (Original), Fine Motion (Original) and Mejiro Ryan (Valentine). This is obtainable via the Nishino Flower wit card, although it will provide
 very low stat output with its 0 Training Effectiveness. In addition to {{{ddesc}}}, Mejiro Ryan (Valentine) has access to new skill, {{{c(Master of Declines)}}} (white: {{{downspeed}}}) which has a
 {{{pct(1467, 1375, 1525)}}}% chance as potential 2.4s speed carryover. {{{t7s}}} and {{{c(After-School Stroll)}}} are recoveries which will activate just before the late-race, so
-XOguri {{{s-pace-icon}}} has an effective proc in her ult {{{festm}}}. One disadvantage is to foregoing {{{divspd}}}
+XOguri {{{s-pace-icon}}} has an effective proc in her ult {{{festm}}}. One disadvantage is to forego {{{divspd}}}
 as it may force the ult proc during the mid race {{{pct(1467, 1100, 2200)}}}% of the time.
 
 Effective inherited acceleration skills are {{{botbi}}}, {{{rodi}}}, {{{ci(A Warm cup for you)}}} {{{s-front-icon}}} and {{{mpabi}}} {{{s-pace-icon}}} {{{s-late-icon}}} {{{s-end-icon}}}.
@@ -420,7 +420,7 @@ A table of high-effect inheritances and gold skills are given here:
 | **Skill type**          | **ALL**                                               | **Front** {{{s-front-icon}}}  | **Pace** {{{s-pace-icon}}}         | **Late** {{{s-late-icon}}}         | **End** {{{s-end-icon}}} |
 | Early-Mid Accel         |                                                       |                               |                                    |                                    |                          |
 | Early-Mid Velocity      |                                                       |                               | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{ustan}}}              |
-| Gold Late Accel         | {{{nsm}}}                                             |                               | {{{ddesc}}}                        |   {{{ftbrink}}} {{{br}}} {{{oyl}}}         | {{{ftbrink}}}            |
+| Gold Late Accel         | {{{nsm}}}                                             |                               | {{{ddesc}}}                        | {{{ftbrink}}} {{{br}}} {{{oyl}}}   | {{{ftbrink}}}            |
 | Inherited Late Accel    | {{{sstari}}}                                          | {{{rodi}}}{{{br}}}{{{botbi}}} | {{{mpabi}}}                        | {{{mpabi}}}                        | {{{mpabi}}}              |
 | Gold Late Velocity      | {{{poc}}} {{{br}}} {{{downspeed}}}                    |                               |                                    |                                    |                          |
 | Inherited Late Velocity | {{{lovi}}} {{{br}}} {{{tpulsei}}} {{{br}}} {{{bobi}}} |                               |                                    |                                    |                          |
@@ -433,6 +433,7 @@ A table of high-effect inheritances and gold skills are given here:
 - XOguri {{{s-pace-icon}}}: Has proc of her ult {{{festm}}} just before the late race, providing speed carryover and acceleration. May need to forego
   {{{divspd}}} due to ult proc requirements.
 - Rice Shower (Original) {{{s-pace-icon}}}:
+- Tokai Teio (Original) {{{s-pace-icon}}}:
 - Mejiro Ryan (Valentine) {{{s-pace-icon}}}:
 - Mr C.B. {{{s-end-icon}}}: While {{{eshadow}}} is not relevant, she still has a powerful gold skill, {{{c(beautiful form)}}}, that no
   other uma has. This is a Current Speed skill that activates at the third corner, perfect for speed carryover and effective in the accel zone.
