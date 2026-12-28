@@ -187,6 +187,7 @@
 #+MACRO: bobi {{{ci(Barcarole of Blessings)}}}
 #+MACRO: mpabi {{{ci(moving past\, and beyond)}}}
 #+MACRO: botbi {{{ci(Bring on the Banquet!)}}}
+#+MACRO: wtwli {{{ci(wherever this wonder leads)}}}
 :END:
 
 #+MACRO: diff (eval (number-to-string (- (string-to-number $1) (string-to-number $2))))
@@ -485,20 +486,20 @@ very low stat output with its 0 Training Effectiveness. In addition to {{{ddesc}
 XOguri {{{s-pace-icon}}} has an effective proc in her ult {{{festm}}}. One disadvantage is to forego {{{divspd}}}
 as it may force the ult proc during the mid race {{{pct(1467, 1100, 2200)}}}% of the time.
 
-Effective inherited acceleration skills are {{{botbi}}}, {{{rodi}}}, {{{ci(A Warm cup for you)}}} {{{s-front-icon}}} and {{{mpabi}}} {{{s-pace-icon}}} {{{s-late-icon}}} {{{s-end-icon}}}.
+Effective inherited acceleration skills are {{{botbi}}}, {{{rodi}}}, {{{ci(A Warm cup for you)}}} for Front {{{s-front-icon}}} and {{{mpabi}}} for the others {{{s-pace-icon}}} {{{s-late-icon}}} {{{s-end-icon}}}.
 {{{c(Solid Strike)}}} would be an effective speed carryover and accel but given the 12-person lobby and the existence of Kitasan Black (NY) with her {{{botb}}},
 the activation requirements are too harsh and should **NOT** be picked. Pace Chasers also don't have the inherits {{{ci(A Warm Cup for You)}}} and {{{botbi}}} as they have too harsh a requirement
 because of the same factors. While unreliable at times, {{{mpabi}}} (6-8th) is fine for Pace, assuming Fronts become a dominant force for this track.
 
 A table of high-effect inheritances and gold skills are given here:
 
-| **Skill type**          | **ALL**                                               | **Front** {{{s-front-icon}}}  | **Pace** {{{s-pace-icon}}}         | **Late** {{{s-late-icon}}}         | **End** {{{s-end-icon}}} |
-| Early-Mid Accel         |                                                       |                               |                                    |                                    |                          |
-| Early-Mid Velocity      |                                                       |                               | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{ustan}}}              |
-| Gold Late Accel         | {{{nsm}}}                                             |                               | {{{ddesc}}}                        | {{{ftbrink}}} {{{br}}} {{{oyl}}}   | {{{ftbrink}}}            |
-| Inherited Late Accel    | {{{sstari}}}                                          | {{{rodi}}}{{{br}}}{{{botbi}}} | {{{mpabi}}}                        | {{{mpabi}}}                        | {{{mpabi}}}              |
-| Gold Late Velocity      | {{{poc}}} {{{br}}} {{{downspeed}}}                    |                               |                                    | {{{cc15m}}}                        |                          |
-| Inherited Late Velocity | {{{lovi}}} {{{br}}} {{{tpulsei}}} {{{br}}} {{{bobi}}} |                               |                                    |                                    |                          |
+| **Skill type**          | **ALL**                                               | **Front** {{{s-front-icon}}}                                       | **Pace** {{{s-pace-icon}}}         | **Late** {{{s-late-icon}}}         | **End** {{{s-end-icon}}} |
+| Early-Mid Accel         |                                                       |                                                                    |                                    |                                    |                          |
+| Early-Mid Velocity      |                                                       |                                                                    | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{ustan}}}              |
+| Gold Late Accel         | {{{nsm}}}                                             |                                                                    | {{{ddesc}}}                        | {{{ftbrink}}} {{{br}}} {{{oyl}}}   | {{{ftbrink}}}            |
+| Inherited Late Accel    | {{{sstari}}}                                          | {{{ci(A Warm cup for you)}}} {{{br}}}{{{rodi}}}{{{br}}}{{{botbi}}} | {{{mpabi}}}                        | {{{mpabi}}}                        | {{{mpabi}}}              |
+| Gold Late Velocity      | {{{poc}}} {{{br}}} {{{downspeed}}}                    |                                                                    |                                    | {{{cc15m}}}                        |                          |
+| Inherited Late Velocity | {{{lovi}}} {{{br}}} {{{tpulsei}}} {{{br}}} {{{bobi}}} |                                                                    | {{{wtwli}}}                        | {{{wtwli}}}                        | {{{wtwli}}}              |
 
 
 *** Recommended Umas
