@@ -160,6 +160,9 @@
 #+MACRO: ftbrink {{{c(from the brink)}}}
 #+MACRO: eshadow {{{c(encroaching shadow)}}}
 #+MACRO: cc15m {{{c(15\,000\,000 CC)}}}
+#+MACRO: dodged {{{c(Dodging Danger)}}}
+#+MACRO: prup {{{c(prudent positioning)}}}
+#+MACRO: gw {{{c(groundwork)}}}
 
 #+MACRO: tdifv {{{c(This Dance Is for Vittoria!)}}}
 #+MACRO: sfv {{{c(Shooting for Victory!)}}}
@@ -500,8 +503,9 @@ A table of high-effect inheritances and gold skills are given here:
 :CUSTOM_ID: medium-racecourses-track-1-kyoto-2200m-outer-recommended-umas
 :END:
 - Kitasan Black (NY) {{{s-front-icon}}}: The Front uma for Medium tracks from CM23 onwards, she dominates with her
-  {{{botb}}} ult along with her solid early and mid race evos.
-- Silence Suzuka {{{s-front-icon}}} {{{s-runaway-icon}}}:
+  {{{botb}}} ult along with her solid early and mid race evos. She has innate {{{gw}}}, {{{dodged}}} and {{{prup}}}, making her
+  one of the easiest Medium umas to build aside from her career. As such, it is safe to assume all other teams will include her
+  on this track.
 - XOguri {{{s-pace-icon}}}: Has proc of her ult {{{festm}}} just before the late race, providing speed carryover and acceleration. May need to forego
   {{{divspd}}} due to ult proc requirements.
 - Rice Shower (Original) {{{s-pace-icon}}}:
@@ -516,6 +520,10 @@ A table of high-effect inheritances and gold skills are given here:
 :PROPERTIES:
 :CUSTOM_ID: medium-racecourses-track-1-kyoto-2200m-outer-honourable-mentions
 :END:
+- Silence Suzuka {{{s-front-icon}}} {{{s-runaway-icon}}}: Assuming there are no other Runaways, she will survive at around 1050 Stamina {{{stam-icon}}} + 2 Gold recoveries
+  with an 80% chance of full spurt at 1500{{{speed-icon}}}/x{{{stam-icon}}}/1000{{{power-icon}}}/700{{{guts-icon}}}/1200{{{wit-icon}}} on this track. This contrasts
+  with CM23, where she could run with relative ease with 1000 Stamina {{{stam-icon}}}, as this track's downhill section is significantly shorter which increases stamina consumption rate greatly.
+  As a result, the 2 gold skill deficit greatly reduces her chances of taking advantage in the early-mid race and most likely relegated to support for Kitasan to setup catapult.
 
 *** Team Composition Notes
 :PROPERTIES:
