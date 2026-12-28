@@ -483,7 +483,7 @@ XOguri {{{s-pace-icon}}} has an effective proc in her ult {{{festm}}}. One disad
 as it may force the ult proc during the mid race {{{pct(1467, 1100, 2200)}}}% of the time.
 
 Effective inherited acceleration skills are {{{botbi}}}, {{{rodi}}}, {{{ci(A Warm cup for you)}}} {{{s-front-icon}}} and {{{mpabi}}} {{{s-pace-icon}}} {{{s-late-icon}}} {{{s-end-icon}}}.
-{{{c(Solid Strike)}}} would be an effective speed carryover and accel but given the plethora of front/Runaway choices, 12-person lobby and the existence of Kitasan Black (NY) with her {{{botb}}},
+{{{c(Solid Strike)}}} would be an effective speed carryover and accel but given the 12-person lobby and the existence of Kitasan Black (NY) with her {{{botb}}},
 the activation requirements are too harsh and should **NOT** be picked. Pace Chasers also don't have the inherits {{{ci(A Warm Cup for You)}}} and {{{botbi}}} as they have too harsh a requirement
 because of the same factors. While unreliable at times, {{{mpabi}}} (6-8th) is fine for Pace, assuming Fronts become a dominant force for this track.
 
@@ -522,8 +522,9 @@ A table of high-effect inheritances and gold skills are given here:
 :END:
 - Silence Suzuka {{{s-front-icon}}} {{{s-runaway-icon}}}: Assuming there are no other Runaways, she will survive at around 1050 Stamina {{{stam-icon}}} + 2 Gold recoveries
   with an 80% chance of full spurt at 1500{{{speed-icon}}}/x{{{stam-icon}}}/1000{{{power-icon}}}/700{{{guts-icon}}}/1200{{{wit-icon}}} on this track. This contrasts
-  with CM23, where she could run with relative ease with 1000 Stamina {{{stam-icon}}}, as this track's downhill section is significantly shorter which increases stamina consumption rate greatly.
-  As a result, the 2 gold skill deficit greatly reduces her chances of taking advantage in the early-mid race and most likely relegated to support for Kitasan to setup catapult.
+  with CM23, where in CM23 she could run with relative ease with 1000 Stamina {{{stam-icon}}}, as this Kyoto 2200's downhill section is significantly shorter which increases stamina consumption rate greatly.
+  As a result, the 2 gold skill deficit greatly reduces her chances of taking advantage in the early-mid race and most likely relegated to support for Kitasan to set up catapult. In
+  a 12-person format where position is key for individual umas, it will be unlikely to see her be used for this track.
 
 *** Team Composition Notes
 :PROPERTIES:
