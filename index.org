@@ -419,7 +419,7 @@ because of the same factors. {{{mpabi}}} (6-8th) is fine for Pace, assuming Fron
 | Gold Late Accel         |                               | {{{ddesc}}}                        | {{{lsurge}}}{{{br}}}{{{oyl}}}      |                          | {{{nsm}}}                          |
 | Inherited Late Accel    | {{{rodi}}}{{{br}}}{{{botbi}}} | {{{mpabi}}}                        | {{{mpabi}}}                        | {{{mpabi}}}              | {{{sstari}}}                       |
 | Gold Late Velocity      |                               |                                    |                                    |                          | {{{poc}}} {{{br}}} {{{downspeed}}} |
-| Inherited Late Velocity | {{{bobi}}}                    | {{{bobi}}}                         |                                    |                          | {{{lovi}}} {{{br}}} {{{tpulsei}}}  |
+| Inherited Late Velocity |                               |                                    |                                    |                          | {{{lovi}}} {{{br}}} {{{tpulsei}}} {{{br}}} {{{bobi}}} |
 
 
 *** Recommended Umas
