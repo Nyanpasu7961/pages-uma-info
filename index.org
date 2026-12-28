@@ -78,7 +78,7 @@
        (unless (string-empty-p slug)
          (org-entry-put nil "CUSTOM_ID"
                         (if parent (concat parent "-" slug) slug)))))
-   "LEVEL<=2"))
+   "LEVEL<=3"))
 #+end_src
 
 :STYLE_ICON:
@@ -158,7 +158,7 @@
 #+MACRO: downspeed {{{c(downhill speedster)}}}
 #+MACRO: ftbrink {{{c(from the brink)}}}
 #+MACRO: eshadow {{{c(encroaching shadow)}}}
-#+MACRO: cc15m {{{c(15,000,000 CC)}}}
+#+MACRO: cc15m {{{c(15\,000\,000 CC)}}}
 
 #+MACRO: tdifv {{{c(This Dance Is for Vittoria!)}}}
 #+MACRO: sfv {{{c(Shooting for Victory!)}}}
@@ -336,6 +336,9 @@ call_ulc(n=1,dist=1200)
 {{{box(No stat recommendations - ignore stam.)}}}
 
 *** Effective Skills
+:PROPERTIES:
+:CUSTOM_ID: sprint-racecourses-track-1-sapporo-1200m-effective-skills
+:END:
 
 This track's acceleration starts at 800m, which is right before the later half (804.5m) of the final corner.
 Given the short late part of the race, it is critical to have a surplus of acceleration skills and speed carryover
@@ -369,6 +372,9 @@ A table of high-effect inheritances and gold skills are given here:
 
 
 *** Recommended Umas
+:PROPERTIES:
+:CUSTOM_ID: sprint-racecourses-track-1-sapporo-1200m-recommended-umas
+:END:
 - Aston Machan {{{s-front-icon}}}: She is the only Front Runner that is recommended, due to her innate {{{c(Raise the Pitch)}}} and {{{c(leave a footprint in your memory)}}} which provides her with incredible early
   race and late race potential. Her ultimate {{{c(Silent Letter)}}} is also effectively exclusive to her, which could come up despite it's harsh activation conditions when front running her.
   She can achieve astounding results even if solo frontrunning, given the short mid-race may not allow other umas to catch up to her excellent start.
@@ -384,6 +390,9 @@ A table of high-effect inheritances and gold skills are given here:
   late-race.
 
 *** Honourable Mentions
+:PROPERTIES:
+:CUSTOM_ID: sprint-racecourses-track-1-sapporo-1200m-honourable-mentions
+:END:
 - Taiki Shuttle (Original) {{{s-pace-icon}}}: {{{sfv}}} applies on this track just right after the accel zone. Doesn't really have a lot of innate skills that are
   applicable to this track. Would recommend using her on Mile tracks instead.
 - Tosen Jordan {{{s-pace-icon}}}: Sprint G. Can be run as Pace Chaser, especially given her {{{oyl}}} evo, {{{c(Lezzgo!)}}}. Also she’s just cool to me.
@@ -459,7 +468,7 @@ call_ulc(n=1,dist=2200,threshold="speed")
 
 *** Effective Skills
 :PROPERTIES:
-:CUSTOM_ID: effective-skills
+:CUSTOM_ID: medium-racecourses-track-1-kyoto-2200m-outer-effective-skills
 :END:
 
 This track's acceleration starts at 1467m in the later half of the 3rd corner, {{{diff(1467, 1375)}}}m after the sole downhill starts. This means the pace exclusive {{{ddesc}}} {{{s-pace-icon}}} is an impactful skill, having a 90% chance of being effective, providing innate accelerations
@@ -487,7 +496,7 @@ A table of high-effect inheritances and gold skills are given here:
 
 *** Recommended Umas
 :PROPERTIES:
-:CUSTOM_ID: recommended-umas
+:CUSTOM_ID: medium-racecourses-track-1-kyoto-2200m-outer-recommended-umas
 :END:
 - Kitasan Black (NY) {{{s-front-icon}}}: The de facto uma for Medium tracks from CM23 onwards, she dominates with her
   {{{botb}}} ult along with her solid early and mid race evos.
@@ -504,12 +513,12 @@ A table of high-effect inheritances and gold skills are given here:
   
 *** Honourable Mentions
 :PROPERTIES:
-:CUSTOM_ID: honourable-mentions
+:CUSTOM_ID: medium-racecourses-track-1-kyoto-2200m-outer-honourable-mentions
 :END:
 
 *** Team Composition Notes
 :PROPERTIES:
-:CUSTOM_ID: team-composition-notes
+:CUSTOM_ID: medium-racecourses-track-1-kyoto-2200m-outer-team-composition-notes
 :END:
 
 ** Track 2: Sapporo 2000m | {{{winter-icon}}} {{{cloudy-icon}}} Good Right
