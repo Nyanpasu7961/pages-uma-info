@@ -530,11 +530,11 @@ A table of high-effect inheritances and gold skills are given here:
 :END:
 - Silence Suzuka {{{s-front-icon}}} {{{s-runaway-icon}}}: Assuming there are no other Runaways, she will survive at around 1050 Stamina {{{stam-icon}}} + 2 Gold recoveries
   with an 80% chance of full spurt when given stats 1500{{{speed-icon}}}/x{{{stam-icon}}}/1000{{{power-icon}}}/700{{{guts-icon}}}/1200{{{wit-icon}}} on this track. This contrasts
-  with CM23, where in CM23 she could run with relative ease with 1000 Stamina {{{stam-icon}}}, as this Kyoto 2200's downhill section is significantly shorter which increases stamina consumption rate greatly.
+  with CM23, where in CM23 she could run with relative ease with 1000 Stamina {{{stam-icon}}}, as Kyoto 2200's downhill section is significantly shorter which increases stamina consumption rate greatly.
   As a result, the 1/2 gold skill deficit greatly reduces her chances of taking advantage in the early-mid race and most likely relegated to support for Kitasan to set up catapult. In
   a 12-person format where position is key for individual umas, it will be unlikely to see her be used as a Runaway for this track. She can be used
   as a Front Runner but there are better options such as Mihono Bourbon (Valentine).
-- Symboli Rudolf {{{s-pace-icon}}}: {{{dom}}} in her kit evolves into a strong 0.45 Current Speed skill, {{{c(eyes of an emperor)}}},
+- Symboli Rudolf {{{s-pace-icon}}} {{{s-late-icon}}}: {{{dom}}} in her kit evolves into a strong 0.45 Current Speed skill, {{{c(eyes of an emperor)}}},
   activated within the late race. With access to {{{poc}}} (evo {{{c(unquestioned might)}}}) and {{{pcc1}}}, she has solid mid-late
   game potential.
 - Eishin Flash (Valentine) {{{s-late-icon}}}: Similar to Rudolf, {{{dom}}} has evolved into an extremely powerful
