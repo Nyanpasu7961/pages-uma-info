@@ -214,7 +214,7 @@
                ("Late Race" ,(/ 2.0 3) ,(/ 5.0 6))
                ("Last Spurt" ,(/ 5.0 6) 1))
              "<br>")
-  	  (format "Triple 7s Activation: %dm (%d)"
+  	  (format "Triple 7s Activation: %dm (%dm from Late Race start)"
   		  (- dist 777) (- (- dist 777) (funcall pos (/ 2.0 3))))
             (if stats
                 (concat "<br><br>Threshold: "
