@@ -437,8 +437,8 @@ A table of high-effect inheritances and gold skills are given here:
 - Mejiro Ryan (Valentine) {{{s-pace-icon}}}:
 - Mr C.B. {{{s-end-icon}}}: While {{{eshadow}}} is not relevant, she still has a powerful gold skill, {{{c(beautiful form)}}}, that no
   other uma has. This is a Current Speed skill that activates at the third corner, perfect for speed carryover and effective in the accel zone.
-  Her {{{c(lyrical journey)}}} is a solid skill to keep up with the pack, especially given the front dominance of this track which will usually
-  be better {{{c(anchors aweigh!)}}}.
+  Her {{{c(lyrical journey)}}} is a solid skill to keep up with the pack, especially given the front dominance of this track making it usually
+  better {{{c(anchors aweigh!)}}}.
   
 *** Honourable Mentions
 
