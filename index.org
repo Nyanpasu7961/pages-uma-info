@@ -499,7 +499,7 @@ A table of high-effect inheritances and gold skills are given here:
 :PROPERTIES:
 :CUSTOM_ID: medium-racecourses-track-1-kyoto-2200m-outer-recommended-umas
 :END:
-- Kitasan Black (NY) {{{s-front-icon}}}: The de facto uma for Medium tracks from CM23 onwards, she dominates with her
+- Kitasan Black (NY) {{{s-front-icon}}}: The Front uma for Medium tracks from CM23 onwards, she dominates with her
   {{{botb}}} ult along with her solid early and mid race evos.
 - Silence Suzuka {{{s-front-icon}}} {{{s-runaway-icon}}}:
 - XOguri {{{s-pace-icon}}}: Has proc of her ult {{{festm}}} just before the late race, providing speed carryover and acceleration. May need to forego
