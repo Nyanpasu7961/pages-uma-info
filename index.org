@@ -1,4 +1,5 @@
 #+TITLE: ULC Track Primer January 2027
+#+INCLUDE: 
 
 :HTML_HEADER_LINES:
 #+SETUPFILE: https://fniessen.github.io/org-html-themes/org/setup/html-theme-readtheorg.setup
@@ -480,7 +481,7 @@ as it may force the ult proc during the mid race {{{pct(1467, 1100, 2200)}}}% of
 
 Effective inherited acceleration skills are {{{botbi}}}, {{{rodi}}}, {{{ci(A Warm cup for you)}}} {{{s-front-icon}}} and {{{mpabi}}} {{{s-pace-icon}}} {{{s-late-icon}}} {{{s-end-icon}}}.
 {{{c(Solid Strike)}}} would be an effective speed carryover and accel but given the plethora of front/Runaway choices, 12-person lobby and the existence of Kitasan Black (NY) with her {{{botb}}},
-the activation requirements are too harsh and should **NOT** be picked. Pace Chasers also don't have inherits such as {{{ci(A Warm Cup for You)}}} and {{{botbi}}} have too harsh a requirement
+the activation requirements are too harsh and should **NOT** be picked. Pace Chasers also don't have the inherits {{{ci(A Warm Cup for You)}}} and {{{botbi}}} as they have too harsh a requirement
 because of the same factors. While unreliable at times, {{{mpabi}}} (6-8th) is fine for Pace, assuming Fronts become a dominant force for this track.
 
 A table of high-effect inheritances and gold skills are given here:
@@ -500,7 +501,7 @@ A table of high-effect inheritances and gold skills are given here:
 :END:
 - Kitasan Black (NY) {{{s-front-icon}}}: The de facto uma for Medium tracks from CM23 onwards, she dominates with her
   {{{botb}}} ult along with her solid early and mid race evos.
-- Silence Suzuka {{{s-front-icon}}} {{{s-runaway-icon}}}: 
+- Silence Suzuka {{{s-front-icon}}} {{{s-runaway-icon}}}:
 - XOguri {{{s-pace-icon}}}: Has proc of her ult {{{festm}}} just before the late race, providing speed carryover and acceleration. May need to forego
   {{{divspd}}} due to ult proc requirements.
 - Rice Shower (Original) {{{s-pace-icon}}}:
