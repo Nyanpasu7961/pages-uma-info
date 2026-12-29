@@ -638,7 +638,7 @@ call_ulc(n=1,dist=2000,threshold="stam")
 :END:
 
 Kitasan doesn't exist on Dirt tracks. But that only means you're under new management.
-Say hello to Copano Rickey the doofus Feng Shui girl who will rock your socks
+Say hello to Copano Rickey the goofy ass Feng Shui girl who will rock your socks
 off with her insane amount of accel and carryover solely from the ult. XOguri also makes a return here
 to kill your ass if you ever thought you could escape from her. No Dom debuffing here though, so
 that's a good thing at least.
