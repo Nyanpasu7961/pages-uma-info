@@ -44,26 +44,27 @@
     (defun gen-map (file &optional size)
       (format "@@html:<img src=\"%s\" width=\"%s\" alt=\"\" style=\"display:block; margin:0 auto;\">@@"
     	  file (or size 800)))
-  (defun my/skill (name &optional i)
-    "Return an inline HTML popover for the skill called NAME.
-  i is the is_inherit value, defaulting to 0."
-    (let* ((inherit (cond ((numberp i) i)
-                          ((stringp i) (string-to-number i))
-                          (t 0)))
-           (db (sqlite-open (expand-file-name "./res/skill_desc.db")))
-           (row (car (sqlite-select
-                      db
-                      "SELECT rowid, skill_name, description FROM skills
-                       WHERE LOWER(skill_name) = LOWER(?) AND is_inherit = ? LIMIT 1"
-                      (list name inherit)))))
-      (sqlite-close db)
-      (if (not row)
-          name
-        (let* ((desc (string-replace "\r" "" (nth 2 row)))
-               (desc (string-replace "\n" "<br>" desc))
-               (desc (string-replace "@" "<br>@<br>" desc)))
-          (format "@@html:<button class=\"more\" data-for=\"s%s\">%s</button><span class=\"details\" id=\"s%s\">%s</span>@@"
-                  (nth 0 row) (nth 1 row) (nth 0 row) desc)))))
+(defun my/skill (name &optional i)
+  "Return an inline HTML popover for the skill called NAME.
+i is the is_inherit value, defaulting to 0."
+  (let* ((inherit (cond ((numberp i) i)
+                        ((stringp i) (string-to-number i))
+                        (t 0)))
+         (db (sqlite-open (expand-file-name "./res/skill_desc.db")))
+         (row (car (sqlite-select
+                    db
+                    "SELECT rowid, skill_name, description, border_colour FROM skills
+                     WHERE LOWER(skill_name) = LOWER(?) AND is_inherit = ? LIMIT 1"
+                    (list name inherit)))))
+    (sqlite-close db)
+    (if (not row)
+        name
+      (let* ((desc (string-replace "\r" "" (nth 2 row)))
+             (desc (string-replace "\n" "<br>" desc))
+             (desc (string-replace "@" "<br>@<br>" desc))
+             (colour (or (nth 3 row) 0)))
+        (format "@@html:<button class=\"more\" data-for=\"s%s\">%s</button><span class=\"details border-%s\" id=\"s%s\">%s</span>@@"
+                (nth 0 row) (nth 1 row) colour (nth 0 row) desc)))))
 (defun my/org-add-custom-ids ()
   (interactive)
   (org-map-entries
@@ -260,15 +261,35 @@
   .details {
     position: absolute; top: 0; left: 0; z-index: 2147483647;
     display: block; box-sizing: border-box;
-    width: max-content; max-width: min(400px, 90vw); max-height: min(400px, 90vh);
-    padding: .75rem 1rem; border-radius: 6px;
-    background: #222; color: #eee;
+    width: max-content; max-width: min(400px, 90vw);
+    padding: .75rem 1rem;
+    --fill: #222;                  /* your popover background */
+    --from: #888;                  /* default border */
+    --to: #888;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background:
+      linear-gradient(var(--fill), var(--fill)) padding-box,
+      linear-gradient(135deg, var(--from), var(--to)) border-box;
     box-shadow: 0 4px 16px rgba(0,0,0,.4);
     white-space: normal; overflow-wrap: anywhere; text-align: left;
 
     opacity: 0; visibility: hidden; transform: translateY(6px);
     transition: opacity .2s, transform .2s, visibility .2s;
   }
+  /* 0 = gray */
+  .details.border-0 { --from: #bbbbbb; --to: #777777; }
+  /* 1 = white-yellow */
+  .details.border-1 { --from: #ffffff; --to: #ffd700; }
+
+  /* 2 = pink rainbow */
+  .details.border-2 {
+    background:
+      linear-gradient(var(--fill), var(--fill)) padding-box,
+      linear-gradient(135deg,
+        #ff5fb0, #ff8fab, #ffd1a1, #b5f5c8, #a9d4ff, #d9a6ff, #ff6fc4) border-box;
+  }
+  
   .details.open { opacity: 1; visibility: visible; transform: none; }
 
   .details * { box-sizing: border-box; max-width: 100%; }
