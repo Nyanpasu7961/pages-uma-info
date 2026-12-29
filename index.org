@@ -638,13 +638,13 @@ call_ulc(n=1,dist=2000,threshold="stam")
 :END:
 
 
-| **Skill type**          | **ALL**                                               | **Front** {{{s-front-icon}}}                                       | **Pace** {{{s-pace-icon}}}         | **Late** {{{s-late-icon}}}         | **End** {{{s-end-icon}}} |
-| Early-Mid Accel         |                                                       |                                                                    |                                    |                                    |                          |
-| Early-Mid Velocity      |                                                       |                                                                    | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{ustan}}}              |
-| Late Accel              | {{{nsm}}} {{{br}}} {{{ltcharge}}}                     |                                                                    | {{{ddesc}}}                        | {{{ftbrink}}} {{{br}}} {{{oyl}}}   | {{{ftbrink}}}            |
-| Inherited Late Accel    | {{{sstari}}}                                          | {{{ci(A Warm cup for you)}}} {{{br}}}{{{rodi}}}{{{br}}}{{{botbi}}} | {{{mpabi}}}  {{{br}}}{{{ci(A Warm cup for you)}}}                      | {{{mpabi}}}                        | {{{mpabi}}}              |
-| Gold Late Velocity      | {{{poc}}} {{{br}}} {{{downspeed}}}                    |                                                                    |                                    | {{{cc15m}}}                        |                          |
-| Inherited Late Velocity | {{{lovi}}} {{{br}}} {{{tpulsei}}} {{{br}}} {{{bobi}}} |                                                                    | {{{wtwli}}}                        | {{{wtwli}}}                        | {{{wtwli}}}              |
+| **Skill type**          | **ALL**                                               | **Front** {{{s-front-icon}}}                                       | **Pace** {{{s-pace-icon}}}                        | **Late** {{{s-late-icon}}}         | **End** {{{s-end-icon}}} |
+| Early-Mid Accel         |                                                       |                                                                    |                                                   |                                    |                          |
+| Early-Mid Velocity      |                                                       |                                                                    | {{{hotpurs}}} {{{br}}} {{{ustan}}}                | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{ustan}}}              |
+| Late Accel              | {{{nsm}}} {{{br}}} {{{ltcharge}}}                     |                                                                    | {{{ddesc}}}                                       | {{{ftbrink}}} {{{br}}} {{{oyl}}}   | {{{ftbrink}}}            |
+| Inherited Late Accel    | {{{sstari}}}                                          | {{{ci(A Warm cup for you)}}} {{{br}}}{{{rodi}}}{{{br}}}{{{botbi}}} | {{{mpabi}}}  {{{br}}}{{{ci(A Warm cup for you)}}} | {{{mpabi}}}                        | {{{mpabi}}}              |
+| Gold Late Velocity      | {{{poc}}} {{{br}}} {{{downspeed}}}                    |                                                                    |                                                   |                                    |                          |
+| Inherited Late Velocity | {{{lovi}}} {{{br}}} {{{tpulsei}}} {{{br}}} {{{bobi}}} |                                                                    | {{{wtwli}}}                                       | {{{wtwli}}}                        | {{{wtwli}}}              |
 
 
 *** Recommended Umas
@@ -652,13 +652,22 @@ call_ulc(n=1,dist=2000,threshold="stam")
 :CUSTOM_ID: dirt-racecourses-track-1-morioka-2000m-recommended-umas
 :END:
 
-- XOguri {{{s-pace-icon}}} {{{s-end-icon}}}: Basically one of the most broken umas to descend on this track.
-- Copano Rickey {{{s-front-icon}}} {{{s-pace-icon}}}: {{{ddesc}}} 
-  
+- XOguri {{{s-pace-icon}}} {{{s-end-icon}}}: Basically one of the most broken umas to descend on this track. Ult broken.
+- Yukino Bijin (Original) {{{s-pace-icon}}}: Has innate {{{ddesc}}} and {{{nsm}}}, evos are kinda insane ({{{c(Like They Do in the City!)}}}, {{{c(Snow Gals Know Howta Sled!)}}}).
+  Ult is relevant. lessgo bijin.
+- Copano Rickey {{{s-front-icon}}} {{{s-pace-icon}}}: Ult broken.
+- Smart Falcon (Grand Concert) {{{s-front-icon}}}: Has pretty amazing mid game through her ult {{{c(α-star*)}}}, needs
+  some early game.
+
 *** Honourable Mentions
 :PROPERTIES:
 :CUSTOM_ID: dirt-racecourses-track-1-morioka-2000m-honourable-mentions
 :END:
+
+- Kitasan Black (NY) {{{s-front-icon}}}: Dirt G
+- Smart Falcon (Original) {{{s-front-icon}}}: Powercrept by GC version, but still has solid skills. Ult will proc mid-race, relies on 1-2nd place,
+  will probably fall off if not actiavted.
+- Haru Urara (NY) {{{s-late-icon}}}: Oshi gaming. Ult is fine but not really much support after.
 
 ** Track 2: Kawasaki 1600m | {{{summer-icon}}} {{{cloudy-icon}}} Firm Left
 :PROPERTIES:
