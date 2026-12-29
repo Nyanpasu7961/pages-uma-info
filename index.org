@@ -661,6 +661,11 @@ call_ulc(n=1,dist=2000,threshold="stam")
 
 {{{morioka2000-map}}}
 
+#+begin_box
+Stam Thresholds: At least 601 Stamina {{{stam-icon}}} for the speed threshold, no need to go beyond 800 Stamina {{{stam-icon}}} due to lack of stamina debuffers
+and long 500m downhill unless you're using a Runaway.
+#+end_box
+
 *** Effective Skills
 :PROPERTIES:
 :CUSTOM_ID: dirt-racecourses-track-1-morioka-2000m-effective-skills
