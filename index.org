@@ -518,12 +518,13 @@ A table of high-effect inheritances and gold skills are given here:
 - Mihono Bourbon (Valentine) {{{s-front-icon}}}: Seen her multiple times, good kit, good ult. Not much to really say except she's good and easy to build for this track.
 - XOguri {{{s-pace-icon}}}: Has proc of her ult {{{festm}}} just before the late race, providing speed carryover and acceleration. May need to forego
   {{{divspd}}} due to ult proc requirements. Can include {{{c(u=ma2)}}} as a 4th recovery which will activate {{{diff(1467, 1300)}}}m before the late race,
-  making her very consistent but losing a lot of power from her ult.
+  making her very consistent but losing a lot of power from her ult. However, I would highly recommend placing her
+  in for [[#dirt-racecourses-track-1-morioka-2000m][Dirt's 1st Morioka 2000m track]].
 - Mr C.B. {{{s-end-icon}}}: While {{{eshadow}}} is not relevant, she still has a powerful gold skill, {{{c(beautiful form)}}}, that no
   other uma has. This is a 0.35m/s Current Speed skill that activates at the third corner, perfect for speed carryover and effective in the accel zone.
   Her {{{c(lyrical journey)}}} is a solid skill to keep up with the pack, especially given the front dominance of this track making it effectively
   better {{{c(anchors aweigh!)}}}.
-- Tokai Teio (Original) {{{s-pace-icon}}}: We've seen her in CM23, she's still amazing for this course. Her evo {{{c(talented technique)}}} provides her with powerful early race in combination
+- Tokai Teio (Original) {{{s-pace-icon}}}: We've seen her in CM23 and she's still amazing for this course. Her evo {{{c(talented technique)}}} provides her with powerful early race in combination
   with {{{gw}}}. {{{c(teio step)}}} also gives a critical acceleration and speed boost that can activate in the transition between the
   contiguous uphill and downhill section. When given a form of {{{ddesc}}} and {{{mpabi}}}, she has an all rounder kit that allows her to keep up in all parts of the track.
 - Mejiro Dober (Camping) {{{s-late-icon}}}: For this track, {{{wtwl}}} is also an effective 0.35 Target Speed unique of hers, activating from 5th to 10th position at the downhill start for carryover potential.
@@ -626,6 +627,8 @@ call_ulc(n=3,dist=2500,threshold="stam/guts")
 call_ulc(n=1,dist=2000,threshold="stam")
 
 {{{morioka2000-map}}}
+
+
 
 ** Track 2: Kawasaki 1600m | {{{summer-icon}}} {{{cloudy-icon}}} Firm Left
 :PROPERTIES:
