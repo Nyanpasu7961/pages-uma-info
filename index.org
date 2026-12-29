@@ -644,7 +644,8 @@ to kill your ass if you ever thought you could escape from her. No Dom debuffing
 that's a good thing at least.
 
 Paces have a lot of options this time around as {{{nan}}} exists and {{{c(solid strike)}}} is viable given you can catch up to the Fronts this time around.
-Downhill too long for {{{ddesc}}} though. My oshi Bijin also has a pretty solid shot given her evo options really adjust well to this track so winter's a comin'.
+Downhill too long for {{{ddesc}}} though. My oshi Bijin also has a pretty
+solid shot given her evo options really adjust well to this track so winter's a comin'.
 
 {{{ci(A Warm cup for you)}}} and {{{wtwli}}} are pretty cool as well as carryover options given they activate only during Mid-Race.
 
@@ -668,7 +669,7 @@ Have fun :)
 - XOguri {{{s-pace-icon}}} {{{s-end-icon}}}: Basically one of the most broken umas to descend on this track. Ult broken.
 - Yukino Bijin (Original) {{{s-pace-icon}}}: Has innate {{{ddesc}}} and {{{nsm}}}, evos are kinda insane ({{{c(Like They Do in the City!)}}}, {{{c(Snow Gals Know Howta Sled!)}}}).
   Ult is relevant. lessgo bijin.
-- Copano Rickey {{{s-front-icon}}} {{{s-pace-icon}}}: Ult broken.
+- Copano Rickey {{{s-front-icon}}} {{{s-pace-icon}}}: Ult broken. Make sure to have above at least 1000 power for {{{c(Longmai pulse)}}}
 - Smart Falcon (Grand Concert) {{{s-front-icon}}}: Has pretty amazing 6(12) second mid game through her ult {{{c(α-star*)}}}, needs
   some early game. Has {{{c(Be the Center!)}}}.
 - Hokko Tarumae {{{s-pace-icon}}}: {{{c(Shine On\, Tomakomai! ☆)}}} pretty good. Evos good enough.
