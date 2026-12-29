@@ -681,7 +681,7 @@ Have fun :)
 
 - Kitasan Black (NY) {{{s-front-icon}}}: Dirt G, still a med race tho.
 - Smart Falcon (Original) {{{s-front-icon}}}: Powercrept by GC version, but still has solid skills. Ult will proc mid-race, relies on 1-2nd place,
-  will probably fall off if not actiavted.
+  will probably fall off if not activated.
 - Haru Urara (NY) {{{s-late-icon}}}: Oshi gaming. Ult is fine but not really much support after.
 - Yamanin Zephyr {{{s-pace-icon}}}: {{{abreeze}}} pretty good.
 
