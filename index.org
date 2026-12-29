@@ -169,6 +169,7 @@
 #+MACRO: fullth {{{c(full throttle)}}}
 #+MACRO: dauntl {{{c(dauntless)}}}
 #+MACRO: ftbrink {{{c(from the brink)}}}
+#+MACRO: ltcharge {{{c(lead the charge!)}}}
 
 #+MACRO: tdifv {{{c(This Dance Is for Vittoria!)}}}
 #+MACRO: sfv {{{c(Shooting for Victory!)}}}
@@ -285,15 +286,17 @@
 </style>
 
 <script>
-document.addEventListener("click", (e) => {
-  if (e.target.closest(".details.open")) return;
+const stack = [];  // open popovers, outermost first
 
+document.addEventListener("click", (e) => {
   const btn = e.target.closest(".more");
+  const parent = e.target.closest(".details.open");
   const box = btn && document.getElementById(btn.dataset.for);
   const wasOpen = box && box.classList.contains("open");
 
-  document.querySelectorAll(".details.open")
-    .forEach(d => d.classList.remove("open"));
+  // keep the clicked popover and its ancestors, close everything deeper
+  const keep = parent ? stack.indexOf(parent) + 1 : 0;
+  stack.splice(keep).forEach(d => d.classList.remove("open"));
   if (!box || wasOpen) return;
 
   document.body.appendChild(box);
@@ -312,6 +315,7 @@ document.addEventListener("click", (e) => {
 
   box.offsetWidth;            // apply the position before fading in
   box.classList.add("open");
+  stack.push(box);
 });
 </script>
 #+end_export
@@ -628,7 +632,33 @@ call_ulc(n=1,dist=2000,threshold="stam")
 
 {{{morioka2000-map}}}
 
+*** Effective Skills
+:PROPERTIES:
+:CUSTOM_ID: dirt-racecourses-track-1-morioka-2000m-effective-skills
+:END:
 
+
+| **Skill type**          | **ALL**                                               | **Front** {{{s-front-icon}}}                                       | **Pace** {{{s-pace-icon}}}         | **Late** {{{s-late-icon}}}         | **End** {{{s-end-icon}}} |
+| Early-Mid Accel         |                                                       |                                                                    |                                    |                                    |                          |
+| Early-Mid Velocity      |                                                       |                                                                    | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{ustan}}}              |
+| Late Accel              | {{{nsm}}} {{{br}}} {{{ltcharge}}}                             |                                                                    | {{{ddesc}}}                        | {{{ftbrink}}} {{{br}}} {{{oyl}}}   | {{{ftbrink}}}            |
+| Inherited Late Accel    | {{{sstari}}}                                          | {{{ci(A Warm cup for you)}}} {{{br}}}{{{rodi}}}{{{br}}}{{{botbi}}} | {{{mpabi}}}                        | {{{mpabi}}}                        | {{{mpabi}}}              |
+| Gold Late Velocity      | {{{poc}}} {{{br}}} {{{downspeed}}}                    |                                                                    |                                    | {{{cc15m}}}                        |                          |
+| Inherited Late Velocity | {{{lovi}}} {{{br}}} {{{tpulsei}}} {{{br}}} {{{bobi}}} |                                                                    | {{{wtwli}}}                        | {{{wtwli}}}                        | {{{wtwli}}}              |
+
+
+*** Recommended Umas
+:PROPERTIES:
+:CUSTOM_ID: dirt-racecourses-track-1-morioka-2000m-recommended-umas
+:END:
+
+- XOguri {{{s-pace-icon}}} {{{s-end-icon}}}: Basically one of the most broken umas to descend on this track.
+- Copano Rickey {{{s-front-icon}}} {{{s-pace-icon}}}: {{{ddesc}}} 
+  
+*** Honourable Mentions
+:PROPERTIES:
+:CUSTOM_ID: dirt-racecourses-track-1-morioka-2000m-honourable-mentions
+:END:
 
 ** Track 2: Kawasaki 1600m | {{{summer-icon}}} {{{cloudy-icon}}} Firm Left
 :PROPERTIES:
