@@ -35,7 +35,7 @@
 #+MACRO: br @@html:<br>@@
 
 
-#+OPTIONS: num:nil html-postamble:nil
+#+OPTIONS: num:nil
 #+NAME: setup
 #+begin_src emacs-lisp :results silent :exports none
   (defun gen-icon-style (file &optional size)
