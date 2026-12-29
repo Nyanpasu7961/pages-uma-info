@@ -624,7 +624,7 @@ call_ulc(n=3,dist=2500,threshold="stam/guts")
 :PROPERTIES:
 :CUSTOM_ID: dirt-racecourses-build-recommendations
 :END:
-** Track 1: Morioka 2000m | {{{fall-icon}}} {{{sunny-icon}}} Firm Left [UNDER CONSTRUCTION]
+** Track 1: Morioka 2000m | {{{fall-icon}}} {{{sunny-icon}}} Firm Left
 :PROPERTIES:
 :CUSTOM_ID: dirt-racecourses-track-1-morioka-2000m
 :END:
@@ -643,9 +643,8 @@ off with her insane amount of accel and carryover solely from the ult. XOguri al
 to kill your ass if you ever thought you could escape from her. No Dom debuffing here though, so
 that's a good thing at least.
 
-Paces have a lot of options this time around (see table) due to a downhill just before late race
-and {{{c(solid strike)}}} being viable as you can catch up to the Fronts this time around. My oshi
-Bijin also has a pretty solid shot given her evo options really adjust well to this track so winter's a comin'.
+Paces have a lot of options this time around (see table) as {{{nan}}} exists and {{{c(solid strike)}}} is viable given you can catch up to the Fronts this time around.
+My oshi Bijin also has a pretty solid shot given her evo options really adjust well to this track so winter's a comin'.
 
 Have fun :)
 
@@ -653,7 +652,7 @@ Have fun :)
 | **Skill type**          | **ALL**                                               | **Front** {{{s-front-icon}}}                                       | **Pace** {{{s-pace-icon}}}                                                 | **Late** {{{s-late-icon}}}         | **End** {{{s-end-icon}}} |
 | Early-Mid Accel         |                                                       |                                                                    |                                                                            |                                    |                          |
 | Early-Mid Velocity      |                                                       |                                                                    | {{{hotpurs}}} {{{br}}} {{{ustan}}}                                         | {{{hotpurs}}} {{{br}}} {{{ustan}}} | {{{ustan}}}              |
-| Late Accel              | {{{nsm}}} {{{br}}} {{{ltcharge}}}                     |                                                                    | {{{ddesc}}} {{{br}}} {{{nan}}}              {{{br}}} {{{c(solid strike)}}} | {{{ftbrink}}} {{{br}}} {{{oyl}}}   | {{{ftbrink}}}            |
+| Late Accel              | {{{nsm}}} {{{br}}} {{{ltcharge}}}                     |                                                                    |  {{{nan}}}              {{{br}}} {{{c(solid strike)}}}                     | {{{ftbrink}}} {{{br}}} {{{oyl}}}   | {{{ftbrink}}}            |
 | Inherited Late Accel    | {{{sstari}}}                                          | {{{ci(A Warm cup for you)}}} {{{br}}}{{{rodi}}}{{{br}}}{{{botbi}}} | {{{mpabi}}}  {{{br}}}{{{ci(A Warm cup for you)}}}                          | {{{mpabi}}}                        | {{{mpabi}}}              |
 | Gold Late Velocity      | {{{poc}}} {{{br}}} {{{downspeed}}}                    |                                                                    |                                                                            |                                    |                          |
 | Inherited Late Velocity | {{{lovi}}} {{{br}}} {{{tpulsei}}} {{{br}}} {{{bobi}}} |                                                                    | {{{wtwli}}}                                                                | {{{wtwli}}}                        | {{{wtwli}}}              |
@@ -682,6 +681,11 @@ Have fun :)
   will probably fall off if not actiavted.
 - Haru Urara (NY) {{{s-late-icon}}}: Oshi gaming. Ult is fine but not really much support after.
 - Yamanin Zephyr {{{s-pace-icon}}}: {{{abreeze}}} pretty good.
+
+*** Team Composition Notes
+
+Everyone will likely run Copano Rickey, in either Front or Pace. XOguri maybe less so as she can be relegated to Medium but
+that's probably a poor decision as she's one of the only ones that can keep up in accel apart from Bijin.
 
 ** Track 2: Kawasaki 1600m | {{{summer-icon}}} {{{cloudy-icon}}} Firm Left
 :PROPERTIES:
