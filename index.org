@@ -666,10 +666,10 @@ Have fun :)
 :CUSTOM_ID: dirt-racecourses-track-1-morioka-2000m-recommended-umas
 :END:
 
+- Copano Rickey {{{s-front-icon}}} {{{s-pace-icon}}}: Ult broken, green skill stacking is broken. Make sure to have above at least 1000 power for {{{c(Longmai pulse)}}}
 - XOguri {{{s-pace-icon}}} {{{s-end-icon}}}: Basically one of the most broken umas to descend on this track. Ult broken.
 - Yukino Bijin (Original) {{{s-pace-icon}}}: Has innate {{{ddesc}}} and {{{nsm}}}, evos are kinda insane ({{{c(Like They Do in the City!)}}}, {{{c(Snow Gals Know Howta Sled!)}}}).
   Ult is relevant. lessgo bijin.
-- Copano Rickey {{{s-front-icon}}} {{{s-pace-icon}}}: Ult broken, green skill stacking is broken. Make sure to have above at least 1000 power for {{{c(Longmai pulse)}}}
 - Smart Falcon (Grand Concert) {{{s-front-icon}}}: Has pretty amazing 6(12) second mid game through her ult {{{c(α-star*)}}}, needs
   some early game. Has {{{c(Be the Center!)}}}.
 - Hokko Tarumae {{{s-pace-icon}}}: {{{c(Shine On\, Tomakomai! ☆)}}} pretty good. Evos good enough.
