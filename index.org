@@ -516,10 +516,6 @@ A table of high-effect inheritances and gold skills are given here:
   one of the easiest Medium umas to build aside from her career. As such, it is safe to assume all other teams will include her
   on this track.
 - Mihono Bourbon (Valentine) {{{s-front-icon}}}: Seen her multiple times, good kit, good ult. Not much to really say except she's good and easy to build for this track.
-- XOguri {{{s-pace-icon}}}: Has proc of her ult {{{festm}}} just before the late race, providing speed carryover and acceleration. May need to forego
-  {{{divspd}}} due to ult proc requirements. Can include {{{c(u=ma2)}}} as a 4th recovery which will activate {{{diff(1467, 1300)}}}m before the late race,
-  making her very consistent but losing a lot of power from her ult. However, I would highly recommend placing her
-  in for [[#dirt-racecourses-track-1-morioka-2000m][Dirt's 1st Morioka 2000m track]].
 - Mr C.B. {{{s-end-icon}}}: While {{{eshadow}}} is not relevant, she still has a powerful gold skill, {{{c(beautiful form)}}}, that no
   other uma has. This is a 0.35m/s Current Speed skill that activates at the third corner, perfect for speed carryover and effective in the accel zone.
   Her {{{c(lyrical journey)}}} is a solid skill to keep up with the pack, especially given the front dominance of this track making it effectively
@@ -536,6 +532,10 @@ A table of high-effect inheritances and gold skills are given here:
   On top of this her ult, {{{c(a warm cup for you)}}}, provides an acceleration and carryover on the downhill.
   This may not activate consistently given the 12-person Front-heavy compositions on this track, but it's
   nice to have nonetheless.
+- XOguri {{{s-pace-icon}}}: Has proc of her ult {{{festm}}} just before the late race, providing speed carryover and acceleration. May need to forego
+  {{{divspd}}} due to ult proc requirements. Can include {{{c(u=ma2)}}} as a 4th recovery which will activate {{{diff(1467, 1300)}}}m before the late race,
+  making her very consistent but losing a lot of power from her ult. However, I would highly recommend placing her
+  in for [[#dirt-racecourses-track-1-morioka-2000m][Dirt's 1st Morioka 2000m track]].
   
 *** Honourable Mentions
 :PROPERTIES:
