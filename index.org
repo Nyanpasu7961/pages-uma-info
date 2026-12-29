@@ -562,7 +562,7 @@ A table of high-effect inheritances and gold skills are given here:
 :CUSTOM_ID: medium-racecourses-track-1-kyoto-2200m-outer-team-composition-notes
 :END:
 The above sections for this track assume Kitasan Black (NY) {{{front-icon}}} will be used for this track, meaning at least the
-first 4 slots of the race are already reserved, varying depending on failed {{{ttl}}} and {{{gw}}} procs. 
+first 4 slots of the race are already reserved mid-race, varying depending on failed {{{ttl}}} and {{{gw}}} procs. 
 
 ** Track 2: Sapporo 2000m | {{{winter-icon}}} {{{cloudy-icon}}} Good Right
 :PROPERTIES:
