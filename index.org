@@ -125,8 +125,8 @@
 #+MACRO: hanshin3000-map (eval (gen-map "./res/course_data/10909.png"))
 #+MACRO: hakodate2600-map (eval (gen-map "./res/course_data/10205.png"))
 #+MACRO: nakayama2500i-map (eval (gen-map "./res/course_data/10506.png"))
-#+MACRO: morioka2000-map (eval (gen-map "./res/course_data/11302.png"))
-#+MACRO: kawasaki1600-map (eval (gen-map "./res/course_data/11504.png"))
+#+MACRO: morioka2000-map (eval (gen-map "./res/course_data/11504.png"))
+#+MACRO: kawasaki1600-map (eval (gen-map "./res/course_data/11302.png"))
 #+MACRO: chukyo1800-map (eval (gen-map "./res/course_data/10708.png"))
 :END:
 
@@ -176,6 +176,7 @@
 #+MACRO: bob {{{c(Barcarole of Blessings)}}}
 #+MACRO: botb {{{c(Bring on the Banquet!)}}}
 #+MACRO: festm {{{c(Festive Miracle)}}}
+#+MACRO: wtwl {{{c(wherever this wonder leads)}}}
 
 #+MACRO: ci (eval (my/skill $1 1))
 #+MACRO: tpulsei {{{ci(Triumphant Pulse)}}}
@@ -487,6 +488,7 @@ XOguri {{{s-pace-icon}}} has an effective proc in her ult {{{festm}}}. One disad
 as it may force the ult proc during the mid race {{{pct(1467, 1100, 2200)}}}% of the time.
 
 Effective inherited acceleration skills are {{{botbi}}}, {{{rodi}}}, {{{ci(A Warm cup for you)}}} for Front {{{s-front-icon}}} and {{{mpabi}}} for the others {{{s-pace-icon}}} {{{s-late-icon}}} {{{s-end-icon}}}.
+One interesting velocity inherit is {{{wtwli}}}, which can activate for all styles except Front as a downhill carryover. 
 {{{c(Solid Strike)}}} would be an effective speed carryover and accel but given the 12-person lobby and the existence of Kitasan Black (NY) with her {{{botb}}},
 the activation requirements are too harsh and should **NOT** be picked. Pace Chasers also don't have the inherits {{{ci(A Warm Cup for You)}}} and {{{botbi}}} as they have too harsh a requirement
 because of the same factors. While unreliable at times, {{{mpabi}}} (6-8th) is fine for Pace, assuming Fronts become a dominant force for this track.
@@ -519,6 +521,7 @@ A table of high-effect inheritances and gold skills are given here:
   Her {{{c(lyrical journey)}}} is a solid skill to keep up with the pack, especially given the front dominance of this track making it effectively
   better {{{c(anchors aweigh!)}}}.
 - Tokai Teio (Original) {{{s-pace-icon}}}:
+- Mejiro Dober (Camping) {{{s-late-icon}}}: Camping Dober's ult, {{{wtwl}}}, provides a generous 0.35 speed carryover for 5 seconds
 - Mejiro Ryan (Valentine) {{{s-pace-icon}}}: As mentioned in the previous section, her gold skills provide a speed carryover in {{{c(Master of Declines)}}} and acceleration in {{{ddesc}}}. The
   respective evos {{{c(helping grant your dream)}}} and {{{c(give you a taste of glory)}}}, provide greater mobility just before the late race.
   On top of this her ult, {{{c(a warm cup for you)}}}, provides an acceleration and carryover on the downhill.
