@@ -166,6 +166,9 @@
 #+MACRO: gw {{{c(groundwork)}}}
 #+MACRO: ttl {{{c(taking the lead)}}}
 #+MACRO: dom {{{c(Dominator)}}}
+#+MACRO: fullth {{{c(full throttle)}}}
+#+MACRO: dauntl {{{c(dauntless)}}}
+#+MACRO: ftbrink {{{c(from the brink)}}}
 
 #+MACRO: tdifv {{{c(This Dance Is for Vittoria!)}}}
 #+MACRO: sfv {{{c(Shooting for Victory!)}}}
@@ -520,8 +523,13 @@ A table of high-effect inheritances and gold skills are given here:
   other uma has. This is a 0.35m/s Current Speed skill that activates at the third corner, perfect for speed carryover and effective in the accel zone.
   Her {{{c(lyrical journey)}}} is a solid skill to keep up with the pack, especially given the front dominance of this track making it effectively
   better {{{c(anchors aweigh!)}}}.
-- Tokai Teio (Original) {{{s-pace-icon}}}:
-- Mejiro Dober (Camping) {{{s-late-icon}}}: Camping Dober's ult, {{{wtwl}}}, provides a generous 0.35 speed carryover for 5 seconds
+- Tokai Teio (Original) {{{s-pace-icon}}}: We've seen her in CM23, she's still amazing for this course. Her evo {{{c(talented technique)}}} provides her with powerful early race in combination
+  with {{{gw}}}. {{{c(teio step)}}} also gives a critical acceleration and speed boost that can activate in the transition between the
+  contiguous uphill and downhill section. When given a form of {{{ddesc}}} and {{{mpabi}}}, she has an all rounder kit that allows her to keep up in all parts of the track.
+- Mejiro Dober (Camping) {{{s-late-icon}}}: For this track, {{{wtwl}}} is also an effective 0.35 Target Speed unique of hers, activating from 5th to 10th position at the downhill start for carryover potential.
+  {{{dauntl}}} and {{{ftbrink}}} also provide her with amazing acceleratiion, albeit a slight gamble.
+  Given the expected team compsition of mostly Fronts and Pace, it may be difficult for her to keep up for it to proc if there are no other
+  supporting velocity skills other than {{{fullth}}}, as most of her skills activate close to the start of the late race.
 - Mejiro Ryan (Valentine) {{{s-pace-icon}}}: As mentioned in the previous section, her gold skills provide a speed carryover in {{{c(Master of Declines)}}} and acceleration in {{{ddesc}}}. The
   respective evos {{{c(helping grant your dream)}}} and {{{c(give you a taste of glory)}}}, provide greater mobility just before the late race.
   On top of this her ult, {{{c(a warm cup for you)}}}, provides an acceleration and carryover on the downhill.
