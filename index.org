@@ -688,7 +688,7 @@ Have fun :)
 *** Team Composition Notes
 
 Everyone will likely run Copano Rickey, in either Front or Pace. XOguri maybe less so as she can be relegated to Medium but
-that's probably a poor decision as she's one of the only ones that can keep up in accel apart from Bijin.
+that's probably a poor decision as she's one of the only ones that can keep up in accel.
 
 ** Track 2: Kawasaki 1600m | {{{summer-icon}}} {{{cloudy-icon}}} Firm Left
 :PROPERTIES:
