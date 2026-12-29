@@ -289,6 +289,14 @@ i is the is_inherit value, defaulting to 0."
       linear-gradient(135deg,
         #ff5fb0, #ff8fab, #ffd1a1, #b5f5c8, #a9d4ff, #d9a6ff, #ff6fc4) border-box;
   }
+
+  /* 3 = rainbow */
+  .details.border-3 {
+    background:
+      linear-gradient(var(--fill), var(--fill)) padding-box,
+      linear-gradient(135deg,
+        #ff6b6b, #ffb86b, #fff06b, #7dff8a, #6bd5ff, #b38bff) border-box;
+  }
   
   .details.open { opacity: 1; visibility: visible; transform: none; }
 
