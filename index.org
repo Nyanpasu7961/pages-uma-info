@@ -624,7 +624,7 @@ call_ulc(n=3,dist=2500,threshold="stam/guts")
 :PROPERTIES:
 :CUSTOM_ID: dirt-racecourses-build-recommendations
 :END:
-** Track 1: Morioka 2000m | {{{fall-icon}}} {{{sunny-icon}}} Firm Left
+** Track 1: Morioka 2000m | {{{fall-icon}}} {{{sunny-icon}}} Firm Left [UNDER CONSTRUCTION]
 :PROPERTIES:
 :CUSTOM_ID: dirt-racecourses-track-1-morioka-2000m
 :END:
